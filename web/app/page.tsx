@@ -16,13 +16,13 @@ import {
 import { LAUNCH } from "@/lib/site";
 
 const tagline =
-  "For small FMCG distributors in India: beat ledgers, collections, and a daily close that reconciles cash, UPI and credit.";
+  "For FMCG distributors in India: beat ledgers, collections, and a daily close that reconciles cash, UPI and credit.";
 
 const base = pageMeta({
   slug: "",
   title: "Bolcash — khata app for FMCG distributors in India",
   description:
-    "Khata app for small FMCG distributors in India: beat ledgers, beat collections, UPI reconciliation, GST invoices with Tally export, stock basics, and a daily close that reconciles cash, UPI and credit.",
+    "Khata app for FMCG distributors in India: beat ledgers, beat collections, UPI reconciliation, GST invoices with Tally export, stock basics, and a daily close that reconciles cash, UPI and credit.",
   keywords: HOME_KEYWORDS,
 });
 
@@ -56,7 +56,7 @@ export default function Home() {
 
       <section className="mt-12">
         <h2 className="text-2xl font-bold">Who it is for</h2>
-        <p className="mt-3 text-lg">Small FMCG distributors with 1-4 beats and 80-300 retailers.</p>
+        <p className="mt-3 text-lg">FMCG distributors.</p>
         <p className="mt-3">
           Also distributors, agencies, FMCG and wholesale businesses, retailers, manufacturers,
           service businesses, restaurants and e-commerce sellers.{" "}

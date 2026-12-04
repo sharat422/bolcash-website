@@ -23,9 +23,9 @@ Facts that are not fully sourced. Fix each, then remove it from this list.
 - `/privacy/` and `/terms/` show "coming soon — the app is in pre-launch". Paste the lawyer-reviewed text to replace them, then set `reviewed: true`. `/about/` and `/contact/` are still drafts: company name, address and team; Grievance Officer name and email; feedback email; reply time.
 - Footer: Grievance Officer name and email are still "TODO: verify". The real name and email were not supplied.
 - `/hi/`: Hindi hero translated by me. Have a native speaker review it. No waitlist form yet (needs the API).
-- Home, business pages and guides still use the earlier udhar khata wording. The confirmed positioning is beat/route collections for small FMCG distributors, plus hardware traders and kirana shops. Align the copy when ready.
+- Home, business pages and guides still use the earlier udhar khata wording. The confirmed positioning is beat/route collections for FMCG distributors, plus hardware traders and kirana shops. Align the copy when ready.
 - Store URLs: the real Google Play and App Store URLs were not supplied. Set `PLAY_STORE_URL` (and later `APP_STORE_URL`) at build time; see the README. Until then no store button, QR code or `/go/*` link is shown.
-- Home: launch month, who-it-is-for numbers (1-4 beats, 80-300 retailers), "staff see only their own beat" and "your data and export are always free" are owner-supplied claims. Keep them true or change the page.
+- Home: launch month, "staff see only their own beat" and "your data and export are always free" are owner-supplied claims. Keep them true or change the page.
 - Home: brand is written "Bolcash" in the new copy, "BolCash" elsewhere (logo, other pages). Pick one spelling.
 - Waitlist: the form collects name, phone, city and business type. The privacy policy is still a placeholder. Publish the reviewed privacy text before the waitlist goes public. The API is built (`POST /waitlist`). Set `NEXT_PUBLIC_API_URL` (web build) and `CORS_ORIGINS` and `DATABASE_URL` (api) in production. No spam protection or rate limiting yet.
 

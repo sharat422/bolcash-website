@@ -44,10 +44,10 @@ test("home page title, language and Open Graph match the hero", async ({ page })
     "Bolcash — khata app for FMCG distributors in India",
   );
   const description = await page.locator('meta[name="description"]').getAttribute("content");
-  expect(description).toMatch(/^Khata app for small FMCG distributors in India/);
+  expect(description).toMatch(/^Khata app for FMCG distributors in India/);
   await expect(page.locator('meta[property="og:description"]')).toHaveAttribute(
     "content",
-    /^For small FMCG distributors in India/,
+    /^For FMCG distributors in India/,
   );
 });
 

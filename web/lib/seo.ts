@@ -1,12 +1,12 @@
 import { SITE_URL } from "./site";
 
 /**
- * Search keywords for Bolcash. Target: small FMCG distributors and agencies
+ * Search keywords for Bolcash. Target: FMCG distributors and agencies
  * in India searching for a khata / billing / collections app, or for answers
  * to their day-to-day questions (beat plan, collections, UPI reconciliation,
  * daily close, GST invoice for the CA).
  *
- * Honest scope: Bolcash is a bookkeeping app for small distributors, not a
+ * Honest scope: Bolcash is a bookkeeping app for distributors, not a
  * full DMS / SFA. So the keywords target khata, billing, ledger and
  * collections terms — not enterprise DMS / SFA / order-booking terms, which
  * the big distributor platforms already own and Bolcash does not do.
@@ -111,7 +111,7 @@ export const FAQ_ITEMS: { question: string; answer: string }[] = [
   {
     question: "Which businesses is Bolcash for?",
     answer:
-      "Small FMCG distributors with one to four beats and eighty to three hundred retailers. Distributors, agencies, FMCG and wholesale businesses, retailers, manufacturers, service businesses, restaurants and e-commerce sellers can use it too.",
+      "FMCG distributors. Agencies, wholesale businesses, retailers, manufacturers, service businesses, restaurants and e-commerce sellers can use it too.",
   },
 ];
 
@@ -124,7 +124,7 @@ export function softwareApplicationJsonLd() {
     applicationCategory: "BusinessApplication",
     operatingSystem: "Android, iOS",
     description:
-      "Khata app for small FMCG distributors in India: beat ledgers, beat collections, UPI reconciliation, GST invoices with Tally export, stock basics, and a daily close that reconciles cash, UPI and credit.",
+      "Khata app for FMCG distributors in India: beat ledgers, beat collections, UPI reconciliation, GST invoices with Tally export, stock basics, and a daily close that reconciles cash, UPI and credit.",
     inLanguage: ["en", "hi", "te", "ta", "kn", "ml", "mr", "gu", "bn", "pa"],
     author: { "@type": "Organization", name: "Bolcash", url: SITE_URL },
   };
@@ -137,7 +137,7 @@ export function organizationJsonLd() {
     name: "Bolcash",
     url: SITE_URL,
     description:
-      "Bolcash is a khata app for small FMCG distributors in India: beat ledgers, collections, and a daily close that reconciles cash, UPI and credit.",
+      "Bolcash is a khata app for FMCG distributors in India: beat ledgers, collections, and a daily close that reconciles cash, UPI and credit.",
   };
 }
 

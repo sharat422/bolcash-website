@@ -14,7 +14,7 @@ const deva = Noto_Sans_Devanagari({
 });
 
 const description =
-  "For small FMCG distributors in India: beat ledgers, collections, and a daily close that reconciles cash, UPI and credit.";
+  "For FMCG distributors in India: beat ledgers, collections, and a daily close that reconciles cash, UPI and credit.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
