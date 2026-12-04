@@ -3,7 +3,7 @@ import { expect, test } from "@playwright/test";
 const content = [
   "/features/",
   "/business/",
-  "/business/kirana/",
+  "/business/distributor/",
   "/guides/",
   "/guides/gst-slabs-explained/",
   "/tools/",

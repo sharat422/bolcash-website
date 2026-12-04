@@ -1,0 +1,22 @@
+{
+  "order": 0,
+  "slug": "distributor",
+  "name": "Distributor",
+  "plural": "distributors",
+  "blurb": "Beat ledgers, bills and a daily close for your distributorship",
+  "intro": "If you buy from companies and sell to retailers on fixed routes, you need to know who owes you and what is left in stock. BolCash keeps the ledger, the bills and the day's close on your phone.",
+  "uses": [
+    {
+      "title": "Retailer ledger",
+      "body": "Every retailer has a ledger. Bills add to it and collections cut it, so you see what is due."
+    },
+    {
+      "title": "Bills and schemes",
+      "body": "Make an item bill with your schemes applied. Stock goes down in the godown or the salesman's van."
+    },
+    {
+      "title": "Daily close",
+      "body": "Match cash, UPI and credit at day-end, beat by beat, and send statements to retailers."
+    }
+  ]
+}

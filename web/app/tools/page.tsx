@@ -7,9 +7,9 @@ import { getTools, toolHref } from "@/lib/tools";
 
 export const metadata = pageMeta({
   slug: "tools",
-  title: "Free tools for shop owners",
+  title: "Free tools for business owners",
   description:
-    "Free calculators for shop owners: GST, interest, EMI, profit margin, discount, amount in words, MSME payment date and udhar reminder messages.",
+    "Free calculators for business owners: GST, interest, EMI, profit margin, discount, amount in words, MSME payment date and udhar reminder messages.",
   keywords: TOOLS_KEYWORDS,
 });
 
@@ -22,7 +22,7 @@ export default function ToolsHub() {
           { name: "Tools", href: "/tools/" },
         ]}
       />
-      <h1 className="mt-2 text-3xl font-bold md:text-4xl">Free tools for shop owners</h1>
+      <h1 className="mt-2 text-3xl font-bold md:text-4xl">Free tools for business owners</h1>
       <p className="mt-3 text-lg text-muted">
         Simple calculators that run on your phone. No sign-up. Nothing you type is sent anywhere.
       </p>
@@ -31,7 +31,7 @@ export default function ToolsHub() {
           <BusinessTile key={t.slug} name={t.name} href={toolHref(t.slug)} blurb={t.blurb} />
         ))}
       </div>
-      <DownloadCTA slug="tools" title="Free tools for shop owners" />
+      <DownloadCTA slug="tools" title="Free tools for business owners" />
     </>
   );
 }

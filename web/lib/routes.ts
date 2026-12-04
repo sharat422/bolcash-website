@@ -17,6 +17,8 @@ const fixed = [
   "/guides/",
   "/hi/",
   "/kn/",
+  "/te/",
+  "/ta/",
 ];
 
 /** Every indexable route, for sitemap.xml. `lastModified` only where the content has an `updated` date. */

@@ -9,7 +9,7 @@ export const metadata = pageMeta({
   slug: "features",
   title: "Features — khata app for FMCG distributors",
   description:
-    "BolCash features: a ledger for each beat, beat collections matched to the bill, a reconciled daily close, GST invoices with export for your CA and Tally, stock basics, income and expenses, customer records, receipt scanning, recurring expenses and reports.",
+    "BolCash features: a ledger for each beat, beat collections matched to the bill, a reconciled daily close, item bills with schemes, stock and van stock, GST invoices with export for your CA and Tally, voice entry, WhatsApp statements, many Indian languages, offline use, and team roles.",
   keywords: FEATURES_KEYWORDS,
 });
 
@@ -50,12 +50,65 @@ export default function Features() {
         </FeatureCard>
       </div>
 
-      <h2 className="mt-10 text-2xl font-bold">For your CA and your stock</h2>
+      <h2 className="mt-10 text-2xl font-bold">Bills, schemes and stock</h2>
+      <div className="mt-4 grid gap-4 sm:grid-cols-2">
+        <FeatureCard title="Item bills with schemes">
+          Make a bill for a retailer. Your schemes are applied on the bill, and the amount goes to
+          the retailer&apos;s ledger.
+        </FeatureCard>
+        <FeatureCard title="Stock and van stock">
+          Items in, items sold, items left, in the godown and in each salesman&apos;s van.
+        </FeatureCard>
+      </div>
+
+      <h2 className="mt-10 text-2xl font-bold">For your CA</h2>
       <div className="mt-4 grid gap-4 sm:grid-cols-2">
         <FeatureCard title="GST invoices and CA/Tally export">
-          GST invoices with export for your CA / Tally.
+          GST invoices, credit notes and GST reports, with export for your CA and Tally.
         </FeatureCard>
-        <FeatureCard title="Stock basics">Items in, items sold, items left.</FeatureCard>
+        <FeatureCard title="Purchase GST check">
+          Compare your purchase bills with the GSTR-2B file your CA gives you.
+        </FeatureCard>
+        <FeatureCard title="Accountant access">
+          Give your accountant a view-only login. They can read and export, not change.
+        </FeatureCard>
+        <FeatureCard title="Import your old records">
+          Bring in an old khata and a bank statement file (CSV or Excel), then match the lines by
+          hand.
+        </FeatureCard>
+      </div>
+
+      <h2 className="mt-10 text-2xl font-bold">Talk to it, in your language</h2>
+      <div className="mt-4 grid gap-4 sm:grid-cols-2">
+        <FeatureCard title="Voice entry">
+          Say an entry aloud. Bolcash reads it, and you check it before it is saved.
+        </FeatureCard>
+        <FeatureCard title="Ask the assistant">
+          Ask about your own business: who owes you, what came in. It only reads your records and
+          cannot change them.
+        </FeatureCard>
+        <FeatureCard title="Your language">
+          English, Hindi, Hinglish, Telugu, Tamil, Kannada, Malayalam, Marathi, Gujarati, Bengali
+          and Punjabi.
+        </FeatureCard>
+        <FeatureCard title="Works offline">
+          Add entries without a network. They upload when you are back online.
+        </FeatureCard>
+      </div>
+
+      <h2 className="mt-10 text-2xl font-bold">Retailer statements and reminders</h2>
+      <div className="mt-4 grid gap-4 sm:grid-cols-2">
+        <FeatureCard title="Statements and reminders">
+          Send a retailer their statement or a payment reminder on WhatsApp or SMS.
+        </FeatureCard>
+        <FeatureCard title="UPI request">
+          Share a UPI link and QR for a payment. You record that it was received. Bolcash does not
+          confirm it with the bank.
+        </FeatureCard>
+        <FeatureCard title="Payment score">
+          A simple score of how a retailer usually pays, with the reasons. It is not a credit bureau
+          score.
+        </FeatureCard>
       </div>
 
       <h2 className="mt-10 text-2xl font-bold">For every business</h2>
@@ -68,7 +121,12 @@ export default function Features() {
           Scan a receipt and review what BolCash reads from it.
         </FeatureCard>
         <FeatureCard title="Recurring expenses">Note the expenses that repeat.</FeatureCard>
-        <FeatureCard title="Reports">See your records as reports.</FeatureCard>
+        <FeatureCard title="Daily summary and reports">
+          A summary of the day, and your records as reports.
+        </FeatureCard>
+        <FeatureCard title="Team roles">
+          Owner, accountant and staff each see and do only what their role allows.
+        </FeatureCard>
       </div>
 
       <DownloadCTA slug="features" title="BolCash features" />

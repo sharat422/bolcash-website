@@ -4,9 +4,9 @@ import { getBusinesses } from "./business";
 describe("business content", () => {
   const all = getBusinesses();
 
-  it("has the 11 business-type pages with unique slugs", () => {
-    expect(all).toHaveLength(11);
-    expect(new Set(all.map((b) => b.slug)).size).toBe(11);
+  it("has the 9 business-type pages with unique slugs", () => {
+    expect(all).toHaveLength(9);
+    expect(new Set(all.map((b) => b.slug)).size).toBe(9);
   });
 
   it("every page has an intro and 3 uses with text", () => {

@@ -5,7 +5,7 @@ describe("getSiteRoutes", () => {
   const routes = getSiteRoutes();
   const paths = routes.map((r) => r.path);
 
-  it("lists the core pages, the hubs and the Hindi and Kannada home pages", () => {
+  it("lists the core pages, the hubs and the Hindi, Kannada, Telugu and Tamil home pages", () => {
     for (const p of [
       "/",
       "/features/",
@@ -15,12 +15,14 @@ describe("getSiteRoutes", () => {
       "/guides/",
       "/hi/",
       "/kn/",
+      "/te/",
+      "/ta/",
       "/privacy/",
       "/terms/",
       "/about/",
       "/contact/",
       "/guides/recording-partial-payments/",
-      "/business/kirana/",
+      "/business/distributor/",
       "/tools/gst-calculator/",
       "/guides/gst-slabs-explained/",
     ]) {

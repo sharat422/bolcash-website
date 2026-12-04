@@ -94,6 +94,16 @@ export const FAQ_ITEMS: { question: string; answer: string }[] = [
       "Yes. Bolcash makes GST invoices with an export for your CA and Tally, and your data and export are always free.",
   },
   {
+    question: "Which languages does Bolcash work in?",
+    answer:
+      "English, Hindi, Hinglish, Telugu, Tamil, Kannada, Malayalam, Marathi, Gujarati, Bengali and Punjabi. You can also speak an entry instead of typing it.",
+  },
+  {
+    question: "Who can see what in my business?",
+    answer:
+      "The owner sees everything. An accountant has a view-only login that can read and export. Staff add entries, and staff on a beat see only the beats assigned to them.",
+  },
+  {
     question: "When does Bolcash launch, and what does it cost?",
     answer:
       "Bolcash launches in December 2026. Join the waitlist and we will message you when it launches, with the price.",
@@ -101,7 +111,7 @@ export const FAQ_ITEMS: { question: string; answer: string }[] = [
   {
     question: "Which businesses is Bolcash for?",
     answer:
-      "Small FMCG distributors with one to four beats and eighty to three hundred retailers. Hardware and building-material traders can use it too.",
+      "Small FMCG distributors with one to four beats and eighty to three hundred retailers. Distributors, agencies, FMCG and wholesale businesses, retailers, manufacturers, service businesses, restaurants and e-commerce sellers can use it too.",
   },
 ];
 
@@ -115,7 +125,7 @@ export function softwareApplicationJsonLd() {
     operatingSystem: "Android, iOS",
     description:
       "Khata app for small FMCG distributors in India: beat ledgers, beat collections, UPI reconciliation, GST invoices with Tally export, stock basics, and a daily close that reconciles cash, UPI and credit.",
-    inLanguage: ["en", "hi", "te", "kn"],
+    inLanguage: ["en", "hi", "te", "ta", "kn", "ml", "mr", "gu", "bn", "pa"],
     author: { "@type": "Organization", name: "Bolcash", url: SITE_URL },
   };
 }

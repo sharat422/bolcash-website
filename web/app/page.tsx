@@ -57,16 +57,13 @@ export default function Home() {
       <section className="mt-12">
         <h2 className="text-2xl font-bold">Who it is for</h2>
         <p className="mt-3 text-lg">Small FMCG distributors with 1-4 beats and 80-300 retailers.</p>
-        <ul className="mt-3 space-y-2">
-          <li>
-            <strong>Hardware and building-material traders:</strong> manage your customer records
-            and record your income and expenses.
-          </li>
-          <li>
-            <strong>Kirana shops:</strong> keep your customer records and your income and expenses
-            in one place.
-          </li>
-        </ul>
+        <p className="mt-3">
+          Also distributors, agencies, FMCG and wholesale businesses, retailers, manufacturers,
+          service businesses, restaurants and e-commerce sellers.{" "}
+          <Link href="/business/" className="inline-flex min-h-11 items-center underline">
+            See all business types
+          </Link>
+        </p>
       </section>
 
       <section className="mt-12">
@@ -80,6 +77,15 @@ export default function Home() {
           </FeatureCard>
           <FeatureCard title="Daily close">
             Cash, UPI, credit given and credit collected, reconciled at the end of the day.
+          </FeatureCard>
+          <FeatureCard title="Bills and schemes">
+            Item bills with your schemes applied, and stock for the godown and each van.
+          </FeatureCard>
+          <FeatureCard title="WhatsApp statements">
+            Send retailers a statement or reminder. Works in Hindi, Telugu and more.
+          </FeatureCard>
+          <FeatureCard title="GST and CA export">
+            GST invoices with an export for your CA and Tally.
           </FeatureCard>
         </div>
       </section>

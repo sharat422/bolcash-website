@@ -1,5 +1,13 @@
 import { describe, expect, it } from "vitest";
-import { cleanPhone, validateWaitlist, WAITLIST_TEXT_KN, type WaitlistValues } from "./waitlist";
+import {
+  BUSINESS_TYPES,
+  cleanPhone,
+  validateWaitlist,
+  WAITLIST_TEXT_KN,
+  WAITLIST_TEXT_TA,
+  WAITLIST_TEXT_TE,
+  type WaitlistValues,
+} from "./waitlist";
 
 const ok: WaitlistValues = {
   name: "Ravi",
@@ -42,5 +50,13 @@ describe("validateWaitlist", () => {
     expect(validateWaitlist({ ...ok, phone: "12345" }, WAITLIST_TEXT_KN)).toBe(
       "10-ಅಂಕಿಯ ಭಾರತೀಯ ಮೊಬೈಲ್ ಸಂಖ್ಯೆಯನ್ನು ನಮೂದಿಸಿ.",
     );
+  });
+});
+
+describe("business types", () => {
+  it("every translated form offers the same values as English", () => {
+    const values = BUSINESS_TYPES.map((t) => t.value);
+    for (const t of [WAITLIST_TEXT_KN, WAITLIST_TEXT_TE, WAITLIST_TEXT_TA])
+      expect(t.businessTypes.map((x) => x.value)).toEqual(values);
   });
 });

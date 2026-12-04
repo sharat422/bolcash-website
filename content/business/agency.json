@@ -1,0 +1,22 @@
+{
+  "order": 1,
+  "slug": "agency",
+  "name": "Agency",
+  "plural": "agencies",
+  "blurb": "Records for an agency that sells for companies",
+  "intro": "An agency sells on behalf of companies and chases the money from many parties. BolCash helps you keep each party's account and see who is late.",
+  "uses": [
+    {
+      "title": "Party accounts",
+      "body": "Keep a separate account for each party, with every bill and every payment against it."
+    },
+    {
+      "title": "Reminders",
+      "body": "Send a payment reminder or a statement on WhatsApp or SMS, in the party's language."
+    },
+    {
+      "title": "Reports for your CA",
+      "body": "Export your invoices and GST reports so your CA does not retype them."
+    }
+  ]
+}

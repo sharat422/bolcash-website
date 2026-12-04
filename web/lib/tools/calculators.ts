@@ -217,7 +217,7 @@ export const calculators: Record<string, Calc> = {
       },
       { name: "name", label: "Customer name", type: "text", default: "" },
       { name: "amount", label: "Amount pending", type: "number", default: "", suffix: "₹" },
-      { name: "shop", label: "Your shop name (optional)", type: "text", default: "" },
+      { name: "shop", label: "Your business name (optional)", type: "text", default: "" },
       {
         name: "phone",
         label: "Customer mobile number (optional)",

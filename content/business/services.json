@@ -1,0 +1,22 @@
+{
+  "order": 6,
+  "slug": "services",
+  "name": "Services",
+  "plural": "service businesses",
+  "blurb": "Invoices and dues for a service business",
+  "intro": "A service business sends an invoice, then waits for the payment. BolCash helps you keep each client's dues and your own costs in one place.",
+  "uses": [
+    {
+      "title": "Client dues",
+      "body": "Record each invoice and each payment, and see who has not paid."
+    },
+    {
+      "title": "Recurring expenses",
+      "body": "Note the costs that repeat, such as rent, so you do not forget them."
+    },
+    {
+      "title": "Reminders",
+      "body": "Send a payment reminder on WhatsApp or SMS."
+    }
+  ]
+}

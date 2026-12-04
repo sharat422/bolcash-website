@@ -1,0 +1,22 @@
+{
+  "order": 8,
+  "slug": "e-commerce",
+  "name": "E-commerce",
+  "plural": "e-commerce sellers",
+  "blurb": "Income, costs and GST records for an online seller",
+  "intro": "An online seller has money coming from many places and costs going out for stock and delivery. BolCash helps you keep it in one record that your CA can use.",
+  "uses": [
+    {
+      "title": "Income and expenses",
+      "body": "Record your sales and your costs, and see them in reports."
+    },
+    {
+      "title": "Bank statement match",
+      "body": "Bring in a bank statement file, then match its lines to your records by hand."
+    },
+    {
+      "title": "GST reports",
+      "body": "Export GST reports and invoices for your CA and Tally."
+    }
+  ]
+}

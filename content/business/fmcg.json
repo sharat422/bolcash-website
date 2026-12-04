@@ -1,0 +1,22 @@
+{
+  "order": 2,
+  "slug": "fmcg",
+  "name": "FMCG",
+  "plural": "FMCG businesses",
+  "blurb": "Beat ledgers and collections for fast-moving goods",
+  "intro": "Fast-moving goods are sold in small, frequent orders on a set route. BolCash keeps a ledger for each beat, so collections stay with the right salesman.",
+  "uses": [
+    {
+      "title": "Beat ledger",
+      "body": "A ledger for each beat or route. Staff see only the beats given to them."
+    },
+    {
+      "title": "Beat collections",
+      "body": "Record who paid, on which bill, and what is still due."
+    },
+    {
+      "title": "Stock and van stock",
+      "body": "Items in, items sold and items left, in the godown and in each van."
+    }
+  ]
+}

@@ -136,3 +136,22 @@ def test_cors_allows_the_website_origin(client: TestClient) -> None:
     )
     assert r.status_code == 200
     assert r.headers["access-control-allow-origin"] == "http://localhost:3000"
+
+
+@pytest.mark.parametrize(
+    "kind",
+    [
+        "agency",
+        "fmcg",
+        "wholesale",
+        "retail",
+        "manufacturing",
+        "services",
+        "restaurant_food",
+        "ecommerce",
+        "kirana",
+    ],
+)
+def test_every_business_type_is_accepted(client: TestClient, kind: str) -> None:
+    r = client.post("/waitlist", json={**GOOD, "business_type": kind})
+    assert r.status_code == 201

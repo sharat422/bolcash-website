@@ -12,13 +12,30 @@ IST = timezone(timedelta(hours=5, minutes=30))
 Text100 = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=100)]
 
 
+# "trader" and "kirana" are the old form values; people may still have the old page open.
+BusinessType = Literal[
+    "distributor",
+    "agency",
+    "fmcg",
+    "wholesale",
+    "retail",
+    "manufacturing",
+    "services",
+    "restaurant_food",
+    "ecommerce",
+    "other",
+    "trader",
+    "kirana",
+]
+
+
 class WaitlistIn(BaseModel):
     """What the website form sends. Nothing else is accepted."""
 
     model_config = ConfigDict(extra="forbid")
 
     name: Text100
-    business_type: Literal["distributor", "trader", "kirana", "other"]
+    business_type: BusinessType
     city: Text100
     phone: str
     consent: Literal[True]  # anything but true is a 422

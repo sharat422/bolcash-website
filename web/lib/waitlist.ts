@@ -3,10 +3,20 @@ import { LAUNCH } from "./site";
 /** `value` is what the API accepts. `label` is what people see. */
 export const BUSINESS_TYPES = [
   { value: "distributor", label: "Distributor" },
-  { value: "trader", label: "Trader" },
-  { value: "kirana", label: "Kirana" },
+  { value: "agency", label: "Agency" },
+  { value: "fmcg", label: "FMCG" },
+  { value: "wholesale", label: "Wholesale" },
+  { value: "retail", label: "Retail" },
+  { value: "manufacturing", label: "Manufacturing" },
+  { value: "services", label: "Services" },
+  { value: "restaurant_food", label: "Restaurant / Food" },
+  { value: "ecommerce", label: "E-commerce" },
   { value: "other", label: "Other" },
 ] as const;
+
+/** Labels for the same values, in order, for a translated form. */
+const typesIn = (labels: string[]) =>
+  BUSINESS_TYPES.map((t, i) => ({ value: t.value, label: labels[i] ?? t.label }));
 
 /** The form fields. The JSON sent to POST {API_URL}/waitlist is these plus `source` (the page slug). */
 export type WaitlistValues = {
@@ -69,12 +79,18 @@ export const WAITLIST_TEXT_KN: WaitlistText = {
   name: "ಹೆಸರು",
   businessType: "ವ್ಯವಹಾರದ ವಿಧ",
   select: "ಆಯ್ಕೆಮಾಡಿ",
-  businessTypes: [
-    { value: "distributor", label: "ವಿತರಕರು" },
-    { value: "trader", label: "ವ್ಯಾಪಾರಿ" },
-    { value: "kirana", label: "ಕಿರಾಣಿ" },
-    { value: "other", label: "ಇತರೆ" },
-  ],
+  businessTypes: typesIn([
+    "ವಿತರಕರು",
+    "ಏಜೆನ್ಸಿ",
+    "FMCG",
+    "ಸಗಟು ವ್ಯಾಪಾರ",
+    "ಚಿಲ್ಲರೆ ವ್ಯಾಪಾರ",
+    "ಉತ್ಪಾದನೆ",
+    "ಸೇವೆಗಳು",
+    "ರೆಸ್ಟೋರೆಂಟ್ / ಆಹಾರ",
+    "ಇ-ಕಾಮರ್ಸ್",
+    "ಇತರೆ",
+  ]),
   city: "ನಗರ",
   phone: "ಫೋನ್ ಸಂಖ್ಯೆ",
   phoneHint: "10-ಅಂಕಿಯ ಭಾರತೀಯ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ.",
@@ -90,6 +106,76 @@ export const WAITLIST_TEXT_KN: WaitlistText = {
     city: "ನಿಮ್ಮ ನಗರವನ್ನು ನಮೂದಿಸಿ.",
     phone: "10-ಅಂಕಿಯ ಭಾರತೀಯ ಮೊಬೈಲ್ ಸಂಖ್ಯೆಯನ್ನು ನಮೂದಿಸಿ.",
     consent: "ಸಂಪರ್ಕಿಸಲು ಒಪ್ಪಲು ಪೆಟ್ಟಿಗೆಯನ್ನು ಟಿಕ್ ಮಾಡಿ.",
+  },
+};
+
+// Telugu form text. Have a native Telugu speaker review before launch.
+export const WAITLIST_TEXT_TE: WaitlistText = {
+  name: "పేరు",
+  businessType: "వ్యాపార రకం",
+  select: "ఎంచుకోండి",
+  businessTypes: typesIn([
+    "పంపిణీదారు",
+    "ఏజెన్సీ",
+    "FMCG",
+    "హోల్\u200cసేల్",
+    "రిటైల్",
+    "తయారీ",
+    "సేవలు",
+    "రెస్టారెంట్ / ఆహారం",
+    "ఈ-కామర్స్",
+    "ఇతర",
+  ]),
+  city: "నగరం",
+  phone: "ఫోన్ నంబర్",
+  phoneHint: "10 అంకెల భారతీయ మొబైల్ నంబర్.",
+  consent: "బోల్‌క్యాష్ విడుదల గురించి నన్ను సంప్రదించడానికి నేను అంగీకరిస్తున్నాను.",
+  submit: "వెయిట్‌లిస్ట్‌లో చేరండి",
+  submitting: "చేరుతున్నారు…",
+  success: `మీరు వెయిట్‌లిస్ట్‌లో ఉన్నారు. బోల్‌క్యాష్ ${LAUNCH}లో విడుదలైనప్పుడు మీకు సందేశం పంపుతాము.`,
+  genericError: "ఏదో తప్పు జరిగింది. దయచేసి మళ్లీ ప్రయత్నించండి.",
+  serverError: "సర్వర్‌ను చేరుకోలేకపోయాము. మీ ఇంటర్నెట్ చూసి మళ్లీ ప్రయత్నించండి.",
+  errors: {
+    name: "మీ పేరు నమోదు చేయండి.",
+    businessType: "మీ వ్యాపార రకాన్ని ఎంచుకోండి.",
+    city: "మీ నగరాన్ని నమోదు చేయండి.",
+    phone: "10 అంకెల భారతీయ మొబైల్ నంబర్ నమోదు చేయండి.",
+    consent: "సంప్రదించడానికి అంగీకరిస్తూ బాక్స్‌ను టిక్ చేయండి.",
+  },
+};
+
+// Tamil form text. Have a native Tamil speaker review before launch.
+export const WAITLIST_TEXT_TA: WaitlistText = {
+  name: "பெயர்",
+  businessType: "வணிக வகை",
+  select: "தேர்ந்தெடுக்கவும்",
+  businessTypes: typesIn([
+    "விநியோகஸ்தர்",
+    "முகவர் நிறுவனம்",
+    "FMCG",
+    "மொத்த வணிகம்",
+    "சில்லறை வணிகம்",
+    "உற்பத்தி",
+    "சேவைகள்",
+    "உணவகம் / உணவு",
+    "இ-காமர்ஸ்",
+    "மற்றவை",
+  ]),
+  city: "நகரம்",
+  phone: "தொலைபேசி எண்",
+  phoneHint: "10 இலக்க இந்திய மொபைல் எண்.",
+  consent: "போல்கேஷ் வெளியீடு பற்றி என்னைத் தொடர்பு கொள்ள ஒப்புக்கொள்கிறேன்.",
+  submit: "காத்திருப்புப் பட்டியலில் சேருங்கள்",
+  submitting: "சேர்கிறது…",
+  success: `நீங்கள் காத்திருப்புப் பட்டியலில் உள்ளீர்கள். போல்கேஷ் ${LAUNCH} மாதம் வெளியானதும் உங்களுக்குச் செய்தி அனுப்புவோம்.`,
+  genericError: "ஏதோ தவறு நடந்தது. மீண்டும் முயற்சிக்கவும்.",
+  serverError: "சர்வரை அடைய முடியவில்லை. இணையத்தைச் சரிபார்த்து மீண்டும் முயற்சிக்கவும்.",
+  errors: {
+    name: "உங்கள் பெயரை உள்ளிடவும்.",
+    businessType: "உங்கள் வணிக வகையைத் தேர்ந்தெடுக்கவும்.",
+    city: "உங்கள் நகரத்தை உள்ளிடவும்.",
+    phone: "10 இலக்க இந்திய மொபைல் எண்ணை உள்ளிடவும்.",
+    consent: "தொடர்பு கொள்ள ஒப்புக்கொண்டு பெட்டியில் டிக் செய்யவும்.",
   },
 };
 

@@ -16,7 +16,7 @@ test("non-tax guide has no CA note", async ({ page }) => {
   await expect(page.getByText("Confirm with a CA.")).toHaveCount(0);
 });
 
-test("hub lists all 16 guides", async ({ page }) => {
+test("hub lists all 18 guides", async ({ page }) => {
   await page.goto("/guides/");
-  await expect(page.locator('main a[href^="/guides/"]')).toHaveCount(16);
+  await expect(page.locator('main a[href^="/guides/"]')).toHaveCount(18);
 });

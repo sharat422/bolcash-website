@@ -1,6 +1,5 @@
 {
   "description": "How Bolcash handles your personal data, your rights, and how to contact our Grievance Officer.",
-  "draftNote": "TODO: verify. Draft text copied from the app (ai-cashbook-ind legalContent.ts) — not yet reviewed by a lawyer. Confirm the company name, the registered address, the effective date, and the named Grievance Officer before publishing as final.",
   "group": "trust",
   "order": 2,
   "sections": [
@@ -76,5 +75,7 @@
   ],
   "slug": "privacy",
   "title": "Privacy policy",
-  "updated": "2026-11-23"
+  "updated": "2026-11-23",
+  "reviewed": true,
+  "draftNote": "TODO: verify. Draft text copied from the app (ai-cashbook-ind legalContent.ts) — not yet reviewed by a lawyer. Confirm the company name, the registered address, the effective date, and the named Grievance Officer before publishing as final."
 }

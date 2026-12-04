@@ -1,0 +1,22 @@
+{
+  "order": 4,
+  "slug": "retail",
+  "name": "Retail",
+  "plural": "retailers",
+  "blurb": "Customer udhar and daily cash for a shop",
+  "intro": "If you run a shop and some customers buy on udhar, you need to remember who took what, and when they paid. BolCash keeps these records on your phone.",
+  "uses": [
+    {
+      "title": "Customer udhar",
+      "body": "Note the udhar each customer takes, and mark it when they pay."
+    },
+    {
+      "title": "Income and expenses",
+      "body": "Record the money that comes in and goes out each day."
+    },
+    {
+      "title": "Speak your entry",
+      "body": "Say an entry aloud in your language, then check it before it is saved."
+    }
+  ]
+}

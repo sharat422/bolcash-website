@@ -1,22 +1,22 @@
 {
-  "order": 5,
+  "order": 3,
   "slug": "wholesale",
   "name": "Wholesale",
   "plural": "wholesalers",
-  "blurb": "Many retailer accounts in one place",
-  "intro": "If you sell to retailers on credit, you have many accounts to follow. BolCash helps you see what each retailer owes you.",
+  "blurb": "Udhar, bills and stock for a wholesale business",
+  "intro": "A wholesaler gives a lot on credit to many buyers. BolCash helps you keep every buyer's dues, bills and payments in one place.",
   "uses": [
     {
-      "title": "Retailer accounts",
-      "body": "Keep the udhar of each retailer in one place."
+      "title": "Buyer ledger",
+      "body": "See what each buyer owes, and the age of the dues."
     },
     {
-      "title": "Payments from buyers",
-      "body": "Record each payment against the right account."
+      "title": "GST invoices",
+      "body": "Make GST invoices and credit notes, and export them for your CA and Tally."
     },
     {
-      "title": "Supplier dues",
-      "body": "Keep track of what you owe your own suppliers, and note it when you pay."
+      "title": "Purchase GST check",
+      "body": "Compare your purchase bills with the purchase GST file your CA gives you."
     }
   ]
 }

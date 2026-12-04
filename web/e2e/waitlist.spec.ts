@@ -36,11 +36,11 @@ test("home page has the launch content and no download CTA, ratings or placehold
 }) => {
   await page.goto("/");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(
-    "Bolcash — the khata that closes the day.",
+    "Bolcash — the khata app for FMCG distributors in India",
   );
   await expect(page.getByText("Launching December 2026").first()).toBeVisible();
   for (const t of ["Beat/route ledger", "Beat collections", "Daily close"]) {
-    await expect(page.getByRole("heading", { name: t })).toBeVisible();
+    await expect(page.getByRole("heading", { name: t, exact: true })).toBeVisible();
   }
   await expect(
     page.getByText("No bank login. No money movement. Your data and export are always free."),
@@ -120,7 +120,7 @@ test.describe("without JavaScript", () => {
   test("the page text renders and the form cannot send anything", async ({ page }) => {
     await page.goto("/");
     await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
-    await expect(page.getByRole("heading", { name: "Daily close" })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Daily close", exact: true })).toBeVisible();
     await expect(page.getByText("Launching December 2026").first()).toBeVisible();
     // Playwright's text search skips <noscript>, so check the HTML and that it is displayed.
     expect(await page.content()).toContain("Please turn on JavaScript to join the waitlist.");

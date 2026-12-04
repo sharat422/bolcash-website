@@ -12,9 +12,11 @@ export const legal = [
   { label: "Terms of use", href: "/terms/" },
 ] as const;
 
-// The 3 language hubs. Confirm each language before launch.
+// The language hubs. Confirm each language before launch.
 export const languages = [
   { code: "en", label: "English", href: "/" },
   { code: "hi", label: "हिन्दी", href: "/hi/" },
+  { code: "te", label: "తెలుగు", href: "/te/" },
+  { code: "ta", label: "தமிழ்", href: "/ta/" },
   { code: "kn", label: "ಕನ್ನಡ", href: "/kn/" },
 ] as const;

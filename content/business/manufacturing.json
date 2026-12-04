@@ -1,0 +1,22 @@
+{
+  "order": 5,
+  "slug": "manufacturing",
+  "name": "Manufacturing",
+  "plural": "manufacturers",
+  "blurb": "Bills, stock and dues for a maker of goods",
+  "intro": "A manufacturer sells to dealers and buys raw material, and both sides run on credit. BolCash keeps your dealer dues, your items and your bills together.",
+  "uses": [
+    {
+      "title": "Dealer dues",
+      "body": "Keep a ledger for each dealer, and send a statement when payment is late."
+    },
+    {
+      "title": "Items and stock",
+      "body": "Keep your item list and see how much stock is left."
+    },
+    {
+      "title": "Income and expenses",
+      "body": "Record what you spend and what you earn, and see it in reports."
+    }
+  ]
+}

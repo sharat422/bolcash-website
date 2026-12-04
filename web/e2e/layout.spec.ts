@@ -9,8 +9,8 @@ for (const width of [360, 768, 1280]) {
       "/features/",
       "/download/",
       "/business/",
-      "/business/kirana/",
-      "/business/mobile/",
+      "/business/distributor/",
+      "/business/e-commerce/",
       "/styleguide/",
     ]) {
       test(`${path} has no sideways scroll and 44px tap targets`, async ({ page }) => {

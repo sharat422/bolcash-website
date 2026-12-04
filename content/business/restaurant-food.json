@@ -1,0 +1,22 @@
+{
+  "order": 7,
+  "slug": "restaurant-food",
+  "name": "Restaurant and food",
+  "plural": "restaurants and food businesses",
+  "blurb": "Daily cash and supplier bills for a food business",
+  "intro": "A restaurant or food stall has daily sales and daily costs, and suppliers who are paid later. BolCash helps you see what came in and what went out.",
+  "uses": [
+    {
+      "title": "Daily income and expenses",
+      "body": "Record each day's sales and costs, then see them in a daily summary."
+    },
+    {
+      "title": "Scan receipts",
+      "body": "Scan a supplier's receipt and check what BolCash reads before you save it."
+    },
+    {
+      "title": "Recurring expenses",
+      "body": "Note the costs that repeat, such as rent and gas."
+    }
+  ]
+}

@@ -10,32 +10,32 @@ export const metadata = pageMeta({
   slug: "business",
   title: "Business types",
   description:
-    "How BolCash helps small FMCG distributors, hardware and building-material traders, and kirana shops.",
+    "How BolCash helps distributors, agencies, FMCG and wholesale businesses, retailers, manufacturers, service businesses, restaurants and e-commerce sellers.",
   keywords: BUSINESS_KEYWORDS,
 });
 
 // The three main segments. One line each, using only features listed on /features/.
 const main = [
   {
-    title: "Small FMCG distributors",
-    who: "One to four beats, and 80 to 300 retailers.",
-    help: "Keep a ledger for each beat, record your collections, and reconcile the daily close.",
-    href: businessHref("fmcg-distributor"),
-    link: "FMCG distributors",
+    title: "Distributors and agencies",
+    who: "You sell to retailers or parties on fixed routes.",
+    help: "Keep a ledger for each beat, make bills with schemes, and reconcile the daily close.",
+    href: businessHref("distributor"),
+    link: "Distributors",
   },
   {
-    title: "Hardware and building-material traders",
-    who: "Customers who buy again and again.",
-    help: "Manage your customer records, and record your income and expenses.",
-    href: businessHref("hardware"),
-    link: "Hardware shops",
+    title: "FMCG and wholesale",
+    who: "Many buyers, small and frequent orders.",
+    help: "Record your collections, keep stock, and make GST invoices for your CA.",
+    href: businessHref("fmcg"),
+    link: "FMCG businesses",
   },
   {
-    title: "Kirana shops",
+    title: "Retail, services and food",
     who: "Regular customers and daily sales.",
     help: "Record your income and expenses, and keep your customer records in one place.",
-    href: businessHref("kirana"),
-    link: "Kirana stores",
+    href: businessHref("retail"),
+    link: "Retailers",
   },
 ];
 
