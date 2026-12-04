@@ -14,16 +14,16 @@ test("footer links reach the trust pages", async ({ page }) => {
   }
 });
 
-test("contact page shows the app's contact details and its draft note", async ({ page }) => {
+test("contact page shows the app's contact details and no draft note", async ({ page }) => {
   await page.goto("/contact/");
   await expect(page.getByText("support@bolcash.com").first()).toBeVisible();
   await expect(page.getByText("privacy@bolcash.com").first()).toBeVisible();
-  await expect(page.getByText("TODO: verify").first()).toBeVisible();
+  await expect(page.getByText("Contact details copied from the app")).toHaveCount(0);
 });
 
-test("terms still show the draft note until a lawyer has reviewed them", async ({ page }) => {
-  for (const path of ["/terms/"]) {
+test("privacy and terms show no draft note", async ({ page }) => {
+  for (const path of ["/privacy/", "/terms/"]) {
     await page.goto(path);
-    await expect(page.getByText(/not yet reviewed by a lawyer/).first()).toBeVisible();
+    await expect(page.getByText(/not yet reviewed by a lawyer/)).toHaveCount(0);
   }
 });

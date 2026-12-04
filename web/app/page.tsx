@@ -20,18 +20,18 @@ const tagline =
 
 const base = pageMeta({
   slug: "",
-  title: "Bolcash — khata app for FMCG distributors in India",
+  title: "Bolcash — bookkeeping app for FMCG distributors in India",
   description:
-    "Khata app for FMCG distributors in India: beat ledgers, beat collections, UPI reconciliation, GST invoices with Tally export, stock basics, and a daily close that reconciles cash, UPI and credit.",
+    "Bookkeeping app for FMCG distributors in India: beat ledgers, beat collections, UPI reconciliation, GST invoices with Tally export, stock basics, and a daily close that reconciles cash, UPI and credit.",
   keywords: HOME_KEYWORDS,
 });
 
 export const metadata: Metadata = {
   ...base,
-  title: { absolute: "Bolcash — khata app for FMCG distributors in India" },
+  title: { absolute: "Bolcash — bookkeeping app for FMCG distributors in India" },
   openGraph: {
     ...base.openGraph,
-    title: "Bolcash — khata app for FMCG distributors in India",
+    title: "Bolcash — bookkeeping app for FMCG distributors in India",
     description: tagline,
   },
 };
@@ -46,7 +46,7 @@ export default function Home() {
       <section>
         <Badge tone="accent">Launching {LAUNCH}</Badge>
         <h1 className="mt-3 text-3xl font-bold md:text-4xl">
-          Bolcash — the khata app for FMCG distributors in India
+          Bolcash — the bookkeeping app for FMCG distributors in India
         </h1>
         <p className="mt-3 text-lg text-muted">{tagline}</p>
         <div className="mt-5">
@@ -104,7 +104,7 @@ export default function Home() {
 
       <section id="waitlist" className="mt-12 scroll-mt-20 rounded-lg bg-surface-2 p-6">
         <h2 className="text-2xl font-bold">Join the waitlist</h2>
-        <p className="mt-2 text-muted">We will message you when Bolcash launches in {LAUNCH}.</p>
+        <p className="mt-2 text-muted">We will message you when Bolcash launches on {LAUNCH}.</p>
         <div className="mt-4">
           <WaitlistForm source="home" />
           <noscript>

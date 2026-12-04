@@ -19,6 +19,12 @@ export const HOME_KEYWORDS = [
   "distributor billing software India",
   "distributor accounting software India",
   "beat ledger app",
+  "bookkeeping app for distributors",
+  "FMCG distributor app",
+  "daily cash close app",
+  "UPI payment tracker for distributors",
+  "distributor collection app",
+  "Tally export app",
   "beat collections app",
   "distributor collections app",
   "GST billing app for distributors",
@@ -38,6 +44,7 @@ export const FEATURES_KEYWORDS = [
   "UPI reconciliation for distributors",
   "GST invoice for distributors",
   "CA Tally export",
+  "Tally export app",
   "distributor stock management",
   "Bolcash",
 ];
@@ -106,7 +113,7 @@ export const FAQ_ITEMS: { question: string; answer: string }[] = [
   {
     question: "When does Bolcash launch, and what does it cost?",
     answer:
-      "Bolcash launches in December 2026. Join the waitlist and we will message you when it launches, with the price.",
+      "Bolcash launches on December 20, 2026. Join the waitlist and we will message you when it launches, with the price.",
   },
   {
     question: "Which businesses is Bolcash for?",
@@ -124,7 +131,7 @@ export function softwareApplicationJsonLd() {
     applicationCategory: "BusinessApplication",
     operatingSystem: "Android, iOS",
     description:
-      "Khata app for FMCG distributors in India: beat ledgers, beat collections, UPI reconciliation, GST invoices with Tally export, stock basics, and a daily close that reconciles cash, UPI and credit.",
+      "Bookkeeping app for FMCG distributors in India: beat ledgers, beat collections, UPI reconciliation, GST invoices with Tally export, stock basics, and a daily close that reconciles cash, UPI and credit.",
     inLanguage: ["en", "hi", "te", "ta", "kn", "ml", "mr", "gu", "bn", "pa"],
     author: { "@type": "Organization", name: "Bolcash", url: SITE_URL },
   };
@@ -136,8 +143,9 @@ export function organizationJsonLd() {
     "@type": "Organization",
     name: "Bolcash",
     url: SITE_URL,
+    logo: SITE_URL + "/bolcash-logo.png",
     description:
-      "Bolcash is a khata app for FMCG distributors in India: beat ledgers, collections, and a daily close that reconciles cash, UPI and credit.",
+      "Bolcash is a bookkeeping app for FMCG distributors in India: beat ledgers, collections, and a daily close that reconciles cash, UPI and credit.",
   };
 }
 

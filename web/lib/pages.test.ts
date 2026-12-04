@@ -35,7 +35,7 @@ describe("trust pages", () => {
     const text = c.sections.flatMap((s) => s.paragraphs).join(" ");
     expect(text).toContain("support@bolcash.com");
     expect(text).toContain("privacy@bolcash.com");
-    expect(text).toContain("Mancherial");
+    expect(text).not.toContain("Mancherial");
     expect(text).not.toContain("TODO: verify");
   });
 

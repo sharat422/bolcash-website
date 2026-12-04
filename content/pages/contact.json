@@ -6,14 +6,15 @@
   "sections": [
     {
       "heading": "Questions and feedback",
-      "paragraphs": ["Email for questions and feedback: support@bolcash.com"]
+      "paragraphs": [
+        "Email for questions and feedback: support@bolcash.com"
+      ]
     },
     {
       "heading": "Grievance Officer",
       "paragraphs": [
         "Name: Grievance Officer",
-        "Email: privacy@bolcash.com",
-        "Postal address: 3-408/26-2, Mancherial, Telangana 504208"
+        "Email: privacy@bolcash.com"
       ]
     },
     {
@@ -26,5 +27,6 @@
   ],
   "slug": "contact",
   "title": "Contact and grievance",
-  "updated": "2026-11-23"
+  "updated": "2026-11-23",
+  "reviewed": true
 }

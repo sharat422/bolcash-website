@@ -48,7 +48,7 @@ describe("DownloadCTA with no store URL configured (the default)", () => {
   it("points to the waitlist and still has the share button and #download anchor", () => {
     expect(html).toContain('href="/#waitlist"');
     expect(html).toContain("Join the waitlist");
-    expect(html).toContain("BolCash launches in December 2026");
+    expect(html).toContain("BolCash launches on December 20, 2026");
     expect(html).toContain("https://wa.me/?text=");
     expect(html).toContain('id="download"');
   });

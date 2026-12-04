@@ -13,7 +13,7 @@
     {
       "heading": "The service",
       "paragraphs": [
-        "Bolcash helps small businesses in India record income, expenses and customer credit (khata), with optional AI-assisted entry."
+        "Bolcash helps small businesses in India record income, expenses and customer credit (ledger), with optional AI-assisted entry."
       ]
     },
     {
@@ -56,5 +56,6 @@
   ],
   "slug": "terms",
   "title": "Terms of use",
-  "updated": "2026-11-23"
+  "updated": "2026-11-23",
+  "reviewed": true
 }

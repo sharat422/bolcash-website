@@ -36,7 +36,7 @@ export function Footer() {
         <Links title="Languages" items={languages} />
         <div>
           <h2 className="text-base font-semibold text-ink">Grievance contact</h2>
-          <p className="mt-2 text-muted">Grievance Officer name and email: TODO: verify</p>
+          <p className="mt-2 text-muted">Grievance Officer email: privacy@bolcash.com</p>
           <Link
             href="/contact/"
             className="inline-flex min-h-11 items-center text-muted underline hover:text-ink"

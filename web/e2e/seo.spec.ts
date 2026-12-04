@@ -38,10 +38,10 @@ test("favicon is linked and served", async ({ page, request }) => {
 test("home page title, language and Open Graph match the hero", async ({ page }) => {
   await page.goto("/");
   await expect(page.locator("html")).toHaveAttribute("lang", "en-IN");
-  await expect(page).toHaveTitle("Bolcash — khata app for FMCG distributors in India");
+  await expect(page).toHaveTitle("Bolcash — bookkeeping app for FMCG distributors in India");
   await expect(page.locator('meta[property="og:title"]')).toHaveAttribute(
     "content",
-    "Bolcash — khata app for FMCG distributors in India",
+    "Bolcash — bookkeeping app for FMCG distributors in India",
   );
   const description = await page.locator('meta[name="description"]').getAttribute("content");
   expect(description).toMatch(/^Khata app for FMCG distributors in India/);

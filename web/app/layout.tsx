@@ -19,7 +19,7 @@ const description =
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Bolcash — digital udhar khata for Indian distributors",
+    default: "Bolcash — bookkeeping app for Indian distributors",
     template: "%s | BolCash",
   },
   description,

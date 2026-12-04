@@ -9,9 +9,9 @@ import { WAITLIST_TEXT_KN } from "@/lib/waitlist";
 
 export const metadata = pageMeta({
   slug: "kn",
-  title: "ಬೋಲ್‌ಕ್ಯಾಶ್ — ಭಾರತದಲ್ಲಿ FMCG ವಿತರಕರಿಗಾಗಿ ಖಾತಾ ಆ್ಯಪ್",
+  title: "ಬೋಲ್‌ಕ್ಯಾಶ್ — ಭಾರತದಲ್ಲಿ FMCG ವಿತರಕರಿಗಾಗಿ ಬುಕ್‌ಕೀಪಿಂಗ್ ಆ್ಯಪ್",
   description:
-    "ಭಾರತದ FMCG ವಿತರಕರಿಗಾಗಿ ಖಾತಾ ಆ್ಯಪ್: ಬೀಟ್ ಲೆಡ್ಜರ್, ಬೀಟ್ ಕಲೆಕ್ಷನ್, UPI ಹೊಂದಾಣಿಕೆ, Tally ರಫ್ತಿನೊಂದಿಗೆ GST ಇನ್‌ವಾಯ್ಸ್, ಸ್ಟಾಕ್ ಮೂಲಭೂತ ಅಂಶಗಳು, ಮತ್ತು ನಗದು, UPI ಹಾಗೂ ಕ್ರೆಡಿಟ್ ಹೊಂದಾಣಿಕೆಯ ದಿನದ ಮುಕ್ತಾಯ.",
+    "ಭಾರತದ FMCG ವಿತರಕರಿಗಾಗಿ ಬುಕ್‌ಕೀಪಿಂಗ್ ಆ್ಯಪ್: ಬೀಟ್ ಲೆಡ್ಜರ್, ಬೀಟ್ ಕಲೆಕ್ಷನ್, UPI ಹೊಂದಾಣಿಕೆ, Tally ರಫ್ತಿನೊಂದಿಗೆ GST ಇನ್‌ವಾಯ್ಸ್, ಸ್ಟಾಕ್ ಮೂಲಭೂತ ಅಂಶಗಳು, ಮತ್ತು ನಗದು, UPI ಹಾಗೂ ಕ್ರೆಡಿಟ್ ಹೊಂದಾಣಿಕೆಯ ದಿನದ ಮುಕ್ತಾಯ.",
   locale: "kn_IN",
 });
 
@@ -62,7 +62,7 @@ export default function KannadaHome() {
       <section>
         <Badge tone="accent">{LAUNCH}ರಲ್ಲಿ ಬಿಡುಗಡೆ</Badge>
         <h1 className="mt-3 text-3xl font-bold md:text-4xl">
-          ಬೋಲ್‌ಕ್ಯಾಶ್ — ಭಾರತದ FMCG ವಿತರಕರಿಗಾಗಿ ಖಾತಾ ಆ್ಯಪ್
+          ಬೋಲ್‌ಕ್ಯಾಶ್ — ಭಾರತದ FMCG ವಿತರಕರಿಗಾಗಿ ಬುಕ್‌ಕೀಪಿಂಗ್ ಆ್ಯಪ್
         </h1>
         <p className="mt-3 text-lg text-muted">{tagline}</p>
         <div className="mt-5">

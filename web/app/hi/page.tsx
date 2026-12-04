@@ -4,9 +4,9 @@ import { pageMeta } from "@/lib/meta";
 
 export const metadata = pageMeta({
   slug: "hi",
-  title: "FMCG डिस्ट्रीब्यूटरों के लिए खाता ऐप",
+  title: "FMCG डिस्ट्रीब्यूटरों के लिए बुककीपिंग ऐप",
   description:
-    "BolCash FMCG डिस्ट्रीब्यूटरों के लिए खाता ऐप है: हर बीट का अलग खाता, वसूली और रोज़ का हिसाब।",
+    "BolCash FMCG डिस्ट्रीब्यूटरों के लिए बुककीपिंग ऐप है: हर बीट का अलग खाता, वसूली और रोज़ का हिसाब।",
 });
 
 // Hindi home page: hero only. Have a native speaker review before launch.

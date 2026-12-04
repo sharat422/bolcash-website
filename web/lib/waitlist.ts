@@ -62,7 +62,7 @@ export const WAITLIST_TEXT_EN: WaitlistText = {
   consent: "I agree to be contacted about the Bolcash launch.",
   submit: "Join the waitlist",
   submitting: "Joining…",
-  success: `You are on the waitlist. We will message you when Bolcash launches in ${LAUNCH}.`,
+  success: `You are on the waitlist. We will message you when Bolcash launches on ${LAUNCH}.`,
   genericError: "Something went wrong. Please try again.",
   serverError: "Could not reach the server. Check your internet and try again.",
   errors: {

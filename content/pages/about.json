@@ -4,7 +4,7 @@
   "group": "trust",
   "title": "About BolCash",
   "description": "What BolCash is, who it is for, and how this website works.",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "reviewed": true,
   "draftNote": "TODO: verify the company details (name, address, team) after the company is created.",
   "sections": [
@@ -18,7 +18,7 @@
     {
       "heading": "Who it is for",
       "paragraphs": [
-        "BolCash is for kirana, medical, dairy, hardware and wholesale shop owners, and for street vendors."
+        "BolCash is for distributors, agencies and manufacturers who sell on credit, collect payments across beats and routes, and close the day's cash."
       ]
     },
     {

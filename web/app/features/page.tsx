@@ -7,7 +7,7 @@ import { FEATURES_KEYWORDS } from "@/lib/seo";
 
 export const metadata = pageMeta({
   slug: "features",
-  title: "Features — khata app for FMCG distributors",
+  title: "Features — bookkeeping app for FMCG distributors",
   description:
     "BolCash features: a ledger for each beat, beat collections matched to the bill, a reconciled daily close, item bills with schemes, stock and van stock, GST invoices with export for your CA and Tally, voice entry, WhatsApp statements, many Indian languages, offline use, and team roles.",
   keywords: FEATURES_KEYWORDS,

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { pageUrl } from "./site";
+import { pageUrl, SITE_URL } from "./site";
 
 /** Title, description and canonical URL for a page. `slug` is "" for home. */
 export function pageMeta({
@@ -21,6 +21,14 @@ export function pageMeta({
     description,
     ...(keywords ? { keywords } : {}),
     alternates: { canonical: url },
-    openGraph: { title, description, url, siteName: "Bolcash", locale, type: "website" },
+    openGraph: {
+      title,
+      description,
+      url,
+      siteName: "Bolcash",
+      locale,
+      type: "website",
+      images: [{ url: SITE_URL + "/bolcash-logo.png", alt: "Bolcash logo" }],
+    },
   };
 }
