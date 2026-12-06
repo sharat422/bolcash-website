@@ -14,8 +14,8 @@
   "gst_slabs": {
     "value": "Main rates are 5%, 18% and 40%, plus 0%/nil. 28% as a general rate is gone. 12% survives only for specified building materials under CBIC Notification 14/2025.",
     "asOf": "2025-09-22",
-    "sourceName": "gst.gov.in (TODO: verify exact page)",
-    "sourceUrl": "https://www.gst.gov.in",
+    "sourceName": "PIB — 56th GST Council recommendations; CBIC Notification No. 14/2025-Central Tax (Rate)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2164586&reg=3&lang=2",
     "data": {
       "rates": [
         0,
