@@ -25,7 +25,7 @@ describe("Breadcrumbs", () => {
     expect(data["@type"]).toBe("BreadcrumbList");
     expect(data.itemListElement[2]).toMatchObject({
       position: 3,
-      item: "https://bolcash.com/guides/gst/",
+      item: "https://www.bolcash.com/guides/gst/",
     });
   });
 });

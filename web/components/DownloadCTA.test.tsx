@@ -18,7 +18,7 @@ describe("DownloadCTA with a Google Play URL configured", () => {
 
   it("shares the page URL on WhatsApp", () => {
     expect(html).toContain(
-      `https://wa.me/?text=${encodeURIComponent("EMI calculator https://bolcash.com/tools/emi/")}`,
+      `https://wa.me/?text=${encodeURIComponent("EMI calculator https://www.bolcash.com/tools/emi/")}`,
     );
   });
 

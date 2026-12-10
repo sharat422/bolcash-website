@@ -1,9 +1,11 @@
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://bolcash.com").replace(
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.bolcash.com").replace(
   /\/$/,
   "",
 );
 
-/** Absolute URL of a page from its slug, e.g. "guides/gst" -> https://bolcash.com/guides/gst/ */
+// Canonical host is www: the apex 301-redirects to www, so the sitemap,
+// canonicals, Open Graph URLs and robots.txt must all list www URLs.
+/** Absolute URL of a page from its slug, e.g. "guides/gst" -> https://www.bolcash.com/guides/gst/ */
 export function pageUrl(slug: string): string {
   const s = slug.replace(/^\/+|\/+$/g, "");
   return s ? `${SITE_URL}/${s}/` : `${SITE_URL}/`;

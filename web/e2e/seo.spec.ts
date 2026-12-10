@@ -5,7 +5,7 @@ test("robots.txt allows everything and points to the sitemap", async ({ request 
   expect(res.ok()).toBe(true);
   const text = await res.text();
   expect(text).toContain("Allow: /");
-  expect(text).toContain("Sitemap: https://bolcash.com/sitemap.xml");
+  expect(text).toContain("Sitemap: https://www.bolcash.com/sitemap.xml");
   expect(text).not.toMatch(/^Disallow:\s*\/\s*$/m);
 });
 
@@ -59,6 +59,6 @@ test("other pages get their own Open Graph title and URL", async ({ page }) => {
   );
   await expect(page.locator('meta[property="og:url"]')).toHaveAttribute(
     "content",
-    "https://bolcash.com/guides/gst-slabs-explained/",
+    "https://www.bolcash.com/guides/gst-slabs-explained/",
   );
 });
