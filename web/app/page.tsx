@@ -104,7 +104,7 @@ export default function Home() {
 
       <section id="waitlist" className="mt-12 scroll-mt-20 rounded-lg bg-surface-2 p-6">
         <h2 className="text-2xl font-bold">Join the waitlist</h2>
-        <p className="mt-2 text-muted">We will message you when Bolcash launches on {LAUNCH}.</p>
+        <p className="mt-2 text-muted">We will message you when Bolcash launches in {LAUNCH}.</p>
         <div className="mt-4">
           <WaitlistForm source="home" />
           <noscript>

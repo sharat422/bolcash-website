@@ -38,7 +38,7 @@ test("home page has the launch content and no download CTA, ratings or placehold
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(
     "Bolcash — the khata app for FMCG distributors in India",
   );
-  await expect(page.getByText("Launching December 20, 2026").first()).toBeVisible();
+  await expect(page.getByText("Launching early January 2027").first()).toBeVisible();
   for (const t of ["Beat/route ledger", "Beat collections", "Daily close"]) {
     await expect(page.getByRole("heading", { name: t, exact: true })).toBeVisible();
   }
@@ -62,7 +62,7 @@ test("waitlist: success shows the message and sends the right JSON", async ({ pa
   await page.getByRole("button", { name: "Join the waitlist" }).click();
   await expect(
     page.getByText(
-      "You are on the waitlist. We will message you when Bolcash launches on December 20, 2026.",
+      "You are on the waitlist. We will message you when Bolcash launches in early January 2027.",
     ),
   ).toBeVisible();
   expect(seen).toEqual([
@@ -121,7 +121,7 @@ test.describe("without JavaScript", () => {
     await page.goto("/");
     await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
     await expect(page.getByRole("heading", { name: "Daily close", exact: true })).toBeVisible();
-    await expect(page.getByText("Launching December 20, 2026").first()).toBeVisible();
+    await expect(page.getByText("Launching early January 2027").first()).toBeVisible();
     // Playwright's text search skips <noscript>, so check the HTML and that it is displayed.
     expect(await page.content()).toContain("Please turn on JavaScript to join the waitlist.");
     expect(

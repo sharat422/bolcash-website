@@ -113,7 +113,7 @@ export const FAQ_ITEMS: { question: string; answer: string }[] = [
   {
     question: "When does Bolcash launch, and what does it cost?",
     answer:
-      "Bolcash launches on December 20, 2026. Join the waitlist and we will message you when it launches, with the price.",
+      "Bolcash launches in early January 2027. Join the waitlist and we will message you when it launches, with the price.",
   },
   {
     question: "Which businesses is Bolcash for?",

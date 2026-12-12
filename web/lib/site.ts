@@ -12,7 +12,7 @@ export function pageUrl(slug: string): string {
 }
 
 /** Planned launch month, as given by the owner. */
-export const LAUNCH = "December 20, 2026";
+export const LAUNCH = "early January 2027";
 
 /** Base URL of the API, from NEXT_PUBLIC_API_URL. Empty means same origin. Dev value is in .env.development. */
 export const API_URL = (process.env.NEXT_PUBLIC_API_URL ?? "").replace(/\/$/, "");

@@ -35,7 +35,7 @@ export function DownloadCTA({
   return (
     <section id="download" className="mt-12 rounded-lg bg-surface-2 p-6">
       <h2 className="text-2xl font-bold">
-        {live ? "Download BolCash" : `BolCash launches on ${LAUNCH}`}
+        {live ? "Download BolCash" : `BolCash launches in ${LAUNCH}`}
       </h2>
       {!live && (
         <p className="mt-2 text-muted">
