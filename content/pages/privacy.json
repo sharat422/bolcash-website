@@ -62,7 +62,7 @@
     {
       "heading": "Data retention",
       "paragraphs": [
-        "Account data is kept while your account is active. A deletion record includes the time and counts of records removed. Older deletion records may also contain an internal account ID and the last four digits of the mobile number. Contact the Grievance Officer for help with retained records."
+        "Account data is kept while your account is active. A deletion record includes the time and counts of records removed. Depending on the server version, deletion records may also contain an internal account ID and the last four digits of the mobile number. Contact the Grievance Officer for help with retained records."
       ]
     },
     {
