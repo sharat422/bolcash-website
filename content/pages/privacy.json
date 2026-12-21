@@ -22,6 +22,17 @@
       ]
     },
     {
+      "heading": "How specific features use data",
+      "paragraphs": [
+        "Sign-in and teamwork. BolCash records account IDs, sign-in attempts, IP addresses and consent choices. StartMessaging or MessageCentral may process your mobile number to deliver a login code. A business can invite staff by phone or email and give them access according to their role.",
+        "Collections and reconciliation. When you use these features, BolCash processes the payee name and UPI ID, payment references, uploaded bank statements and transaction details to prepare payment requests and match collections. A payment QR or link opens a separate UPI app for approval.",
+        "Visits. If the business enables visit location and you grant permission, BolCash can record your approximate or precise location when you save a visit or shop location. The business can compare the two locations. This feature does not track your location in the background.",
+        "Files and deliveries. You can upload spreadsheets, receipts, PDFs, price lists and photos. Delivery records may include the recipient’s name, signature or proof photo. Authorised team members can view records needed for their role.",
+        "Messages and support. Invitations, reminders and shared statements use the recipient details and content you provide. Feedback may include your message and device diagnostics. You can separately opt in to product updates and offers.",
+        "AI choices. With AI processing enabled, speech may be transcribed by Meta or OpenAI. Saving the text of assistant questions and answers for improvement is a separate choice. You can change these choices under Settings → Privacy & consent."
+      ]
+    },
+    {
       "heading": "How we use it",
       "paragraphs": [
         "To provide the cashbook: create your account, store and show your entries, compute balances, reports and reminders.",
@@ -51,14 +62,12 @@
     {
       "heading": "Data retention",
       "paragraphs": [
-        "We keep your data while your account is active. When you delete your account, we erase or anonymise it; we keep only a minimal, PII-free record that a deletion occurred, for compliance."
+        "Account data is kept while your account is active. A deletion record includes the time and counts of records removed. Older deletion records may also contain an internal account ID and the last four digits of the mobile number. Contact the Grievance Officer for help with retained records."
       ]
     },
     {
       "heading": "Children",
-      "paragraphs": [
-        "The app is for business use and not intended for anyone under 18."
-      ]
+      "paragraphs": ["The app is for business use and not intended for anyone under 18."]
     },
     {
       "heading": "Grievance / Data Protection Officer",
@@ -75,7 +84,7 @@
   ],
   "slug": "privacy",
   "title": "Privacy policy",
-  "updated": "2026-11-23",
+  "updated": "2026-12-20",
   "reviewed": true,
   "draftNote": "TODO: verify. Draft text copied from the app (ai-cashbook-ind legalContent.ts) — not yet reviewed by a lawyer. Confirm the company name, the registered address, the effective date, and the named Grievance Officer before publishing as final."
 }

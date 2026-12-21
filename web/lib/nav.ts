@@ -9,6 +9,7 @@ export const legal = [
   { label: "About BolCash", href: "/about/" },
   { label: "Contact and grievance", href: "/contact/" },
   { label: "Privacy policy", href: "/privacy/" },
+  { label: "Delete my BolCash account", href: "/privacy/#delete-account" },
   { label: "Terms of use", href: "/terms/" },
 ] as const;
 

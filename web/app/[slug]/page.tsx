@@ -51,6 +51,39 @@ export default async function SitePage({ params }: Props) {
         </div>
       )}
 
+      {p.slug === "privacy" && (
+        <section
+          id="delete-account"
+          aria-labelledby="delete-heading"
+          className="mt-6 scroll-mt-24 rounded-md border border-line bg-surface-2 p-4"
+        >
+          <h2 id="delete-heading" className="text-xl font-bold">
+            Delete your BolCash account and data
+          </h2>
+          <p className="mt-2">
+            You can request deletion without signing in or reinstalling the app. Email
+            privacy@bolcash.com with the subject “Delete my BolCash account”. Ask how to verify your
+            account. Never send an OTP, PIN, bank statement or identity document by email.
+          </p>
+          <a
+            className="mt-3 inline-flex min-h-11 items-center rounded-md bg-primary px-4 py-2 font-semibold text-on-primary"
+            href="mailto:privacy@bolcash.com?subject=Delete%20my%20BolCash%20account&amp;body=Please%20delete%20my%20BolCash%20account%20and%20associated%20data.%20How%20can%20I%20verify%20ownership%3F"
+          >
+            Request deletion by email
+          </a>
+          <p className="mt-4">
+            <strong>In the app</strong> go to Settings → Business &amp; account → Delete my account.
+            Type <strong>DELETE MY ACCOUNT</strong> and confirm.
+          </p>
+          <p className="mt-2">
+            Deletion is permanent. Export any records you need first. Deleting an owner account
+            removes its businesses and their records, including ledgers, customer details and
+            transactions. Deleting a staff account removes its access to businesses owned by others.
+            Those businesses keep their records. See Data retention below for details.
+          </p>
+        </section>
+      )}
+
       {p.sections.map((s) => (
         <section key={s.heading} className="mt-8">
           <h2 className="text-2xl font-bold">{s.heading}</h2>
