@@ -17,7 +17,7 @@ docker compose up --build               # api + postgres
 
 ## Waitlist API
 
-The home page form posts JSON to `POST /waitlist` on the API. Each signup is one row in `waitlist_signup`
+The English homepage records demo requests with `source=home-demo` so they can be identified for manual follow-up. A request does not schedule an appointment. Translated waitlist forms retain their language codes. The form posts JSON to `POST /waitlist` on the API. Each signup is one row in `waitlist_signup`
 (name, business type, city, phone, consent, source page, created_at in IST). A phone number can join once:
 a second try returns 409 "This number is already on the waitlist".
 
@@ -39,5 +39,5 @@ No download button is shown until a real store URL is set **when you build the w
 | `PLAY_STORE_URL` | `https://play.google.com/store/apps/details?id=<package>`. Turns on the Google Play button, the QR code and the `/go/play` redirect. |
 | `APP_STORE_URL` | `https://apps.apple.com/<country>/app/<name>/id<digits>`. Also needs `appStore: true` in `web/lib/flags.ts`, which stays `false` until the app is approved in the App Store (not for TestFlight). |
 
-A placeholder, a search page, a TestFlight link or an `http://` link is ignored. Until then, pages end with a "Join the waitlist" box, and `/go/play` and `/go/appstore` say the app is not there yet.
+A placeholder, a search page, a TestFlight link or an `http://` link is ignored. Until then, content pages end with a "Request a demo" box, and `/go/play` and `/go/appstore` say the app is not there yet.
 Example: `PLAY_STORE_URL="https://play.google.com/store/apps/details?id=com.example.app" pnpm build`, then `pnpm check:links`.

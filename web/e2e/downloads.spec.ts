@@ -19,7 +19,7 @@ for (const path of content) {
     await page.goto(path);
     const cta = page.locator("#download");
     await expect(cta).toHaveCount(1);
-    await expect(cta.getByRole("link", { name: "Join the waitlist" })).toHaveAttribute(
+    await expect(cta.getByRole("link", { name: "Request a demo" })).toHaveAttribute(
       "href",
       "/#waitlist",
     );

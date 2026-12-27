@@ -193,3 +193,11 @@ export function validateWaitlist(
   if (!v.consent) return text.errors.consent;
   return null;
 }
+
+export const DEMO_TEXT: WaitlistText = {
+  ...WAITLIST_TEXT_EN,
+  consent: "I agree to be contacted about a Bolcash demo.",
+  submit: "Request a demo",
+  submitting: "Sending…",
+  success: "Demo requested. We’ll message you to arrange a time.",
+};

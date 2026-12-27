@@ -55,6 +55,11 @@ export function WaitlistForm({
         }),
       });
       if (res.ok) return setDone(true);
+      if (res.status === 409 && source === "home-demo") {
+        return setError(
+          "This number is already registered. Email support@bolcash.com to arrange a demo.",
+        );
+      }
       let msg = text.genericError;
       try {
         const body = await res.json();
@@ -78,8 +83,11 @@ export function WaitlistForm({
 
   const field = "mb-1 block font-semibold";
   return (
-    <form onSubmit={submit} noValidate>
-      <fieldset disabled={!ready || sending} className="grid min-w-0 gap-4 border-0 p-0">
+    <form onSubmit={submit} noValidate className="min-w-0">
+      <fieldset
+        disabled={!ready || sending}
+        className="grid min-w-0 grid-cols-1 gap-4 border-0 p-0"
+      >
         <div>
           <label htmlFor="wl-name" className={field}>
             {text.name}

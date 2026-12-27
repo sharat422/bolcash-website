@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Noto_Sans, Noto_Sans_Devanagari } from "next/font/google";
-import { Container } from "@/components/Container";
+
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { SITE_URL } from "@/lib/site";
@@ -38,9 +38,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           Skip to content
         </a>
         <Header />
-        <Container className="flex-1 py-8">
-          <main id="main">{children}</main>
-        </Container>
+        <main
+          id="main"
+          className="mx-auto w-full max-w-page flex-1 px-4 py-8 has-[.landing]:max-w-none has-[.landing]:p-0"
+        >
+          {children}
+        </main>
         <Footer />
       </body>
     </html>

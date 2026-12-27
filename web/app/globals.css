@@ -3,35 +3,53 @@
 /* Colour tokens. Light is default; dark follows the phone setting (no JS). */
 :root {
   color-scheme: light dark;
-  --canvas: #fffaf3;
+  --canvas: #fffdf9;
+  --saffron: #d95706;
+  --gold: #ffb239;
+  --ledger: #152337;
+  --on-ledger: #ffffff;
+  --mint: #66d8bc;
+  --positive: #087450;
+  --positive-soft: #def7eb;
+  --shadow: 0 14px 40px -10px rgb(53 37 15 / 19%), 0 2px 8px rgb(53 37 15 / 5%);
   --surface: #ffffff;
-  --surface-2: #fff1e0;
-  --ink: #1c1917;
-  --muted: #57534e;
-  --line: #d6d3d1;
-  --primary: #4f46e5;
-  --primary-strong: #3730a3;
+  --surface-2: #fff4e5;
+  --ink: #152337;
+  --muted: #505d6e;
+  --line: #e4e2dd;
+  --primary: #bf4b08;
+  --primary-strong: #973703;
   --on-primary: #ffffff;
-  --accent: #d66901;
+  --accent: #bb4706;
   --on-accent: #ffffff;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --canvas: #0f1a14;
-    --surface: #16241c;
-    --surface-2: #1c2e24;
+    --canvas: #101822;
+    --saffron: #ffa44e;
+    --positive: #83ecc0;
+    --positive-soft: #113d32;
+    --surface: #182331;
+    --surface-2: #292a2e;
     --ink: #f5f5f4;
-    --muted: #a8b5ac;
-    --line: #2f4538;
-    --primary: #4ade80;
-    --primary-strong: #86efac;
-    --on-primary: #052e16;
+    --muted: #bfc9d4;
+    --line: #394656;
+    --primary: #ffad68;
+    --primary-strong: #ffc78a;
+    --on-primary: #241409;
     --accent: #fbbf24;
-    --on-accent: #1c1917;
+    --on-accent: #152337;
   }
 }
 
 @theme inline {
+  --color-saffron: var(--saffron);
+  --color-ledger: var(--ledger);
+  --color-on-ledger: var(--on-ledger);
+  --color-mint: var(--mint);
+  --color-gold: var(--gold);
+  --color-positive: var(--positive);
+  --color-positive-soft: var(--positive-soft);
   --color-canvas: var(--canvas);
   --color-surface: var(--surface);
   --color-surface-2: var(--surface-2);
@@ -75,4 +93,123 @@
 }
 summary::-webkit-details-marker {
   display: none;
+}
+
+.site-width {
+  width: min(100% - 2.5rem, 74rem);
+  margin-inline: auto;
+}
+@media (min-width: 48rem) {
+  .site-width {
+    width: min(100% - 5rem, 74rem);
+  }
+}
+html {
+  scroll-padding-top: 5rem;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Distributor homepage */
+.hero {
+  background: radial-gradient(ellipse at 76% 75%, var(--surface-2), transparent 62%);
+}
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  letter-spacing: 0.12em;
+  font-weight: 750;
+  text-transform: uppercase;
+  color: var(--primary);
+}
+.eyebrow::before {
+  content: "";
+  width: 1.8rem;
+  height: 3px;
+  background: var(--saffron);
+}
+.section-title {
+  font-size: clamp(1.9rem, 3.3vw, 2.8rem);
+  line-height: 1.18;
+  letter-spacing: -0.045em;
+  font-weight: 750;
+  margin-top: 0.6rem;
+  text-wrap: balance;
+}
+.hero h1 {
+  font-size: clamp(2rem, 9.65vw, 4rem);
+  line-height: 1.11;
+  letter-spacing: -0.058em;
+  font-weight: 780;
+  margin-block: 1.3rem 1.6rem;
+}
+@media (min-width: 64rem) {
+  .hero h1 {
+    font-size: min(5.05vw, 4.35rem);
+  }
+}
+@media (max-width: 32rem) {
+  .eyebrow {
+    font-size: 0.69rem;
+  }
+}
+.tour-option {
+  order: -1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.8rem 0.2rem;
+  min-height: 3rem;
+  font-size: clamp(0.8rem, 1.25vw, 1rem);
+  font-weight: 650;
+  cursor: pointer;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+}
+.tour-option span {
+  color: var(--primary);
+}
+.tour-option:hover {
+  border-color: var(--primary);
+}
+.tour-option:has(:focus-visible) {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+.tour-option:has(:checked) {
+  background: var(--ink);
+  color: var(--canvas);
+  border-color: var(--ink);
+}
+.tour-option:has(:checked) span {
+  color: inherit;
+}
+
+.tour-option:has(input:not(:checked)) + .tour-panel {
+  display: none;
+}
+.tour-option:has(:checked) + .tour-panel {
+  display: grid;
+}
+@supports not selector(:has(*)) {
+  .tour-option {
+    display: none;
+  }
+}
+@media (max-width: 23rem) {
+  .hero .eyebrow {
+    letter-spacing: 0.075em;
+    font-size: 0.65rem;
+  }
+  .hero .eyebrow::before {
+    width: 1.2rem;
+  }
 }

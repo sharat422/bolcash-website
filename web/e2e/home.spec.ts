@@ -21,7 +21,7 @@ for (const [path, h1] of [
     await expect(page.locator("#download")).toHaveCount(1);
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
       "href",
-      /^https:\/\/bolcash\.com\//,
+      /^https:\/\/www\.bolcash\.com\//,
     );
   });
 }

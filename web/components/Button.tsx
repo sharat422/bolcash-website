@@ -6,7 +6,7 @@ const styles = {
 
 /** Class names for anything that looks like a button (links and real <button>s). */
 export const buttonClass = (variant: keyof typeof styles = "primary", className = "") =>
-  `inline-flex min-h-11 items-center justify-center rounded-md px-4 text-base font-semibold ${styles[variant]} ${className}`;
+  `inline-flex min-h-11 items-center justify-center rounded-md px-5 transition-colors text-base font-semibold ${styles[variant]} ${className}`;
 
 export function Button({
   href,
