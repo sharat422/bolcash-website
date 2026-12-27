@@ -58,7 +58,7 @@ export default function Home() {
       <JsonLd data={softwareApplicationJsonLd()} />
       <JsonLd data={organizationJsonLd()} />
       <section className="hero">
-        <div className="site-width grid items-center gap-10 pb-20 pt-8 sm:max-lg:max-w-xl lg:grid-cols-[1.04fr_1fr] lg:gap-12 lg:pb-24 lg:pt-18">
+        <div className="site-width grid items-center gap-8 pb-12 pt-8 sm:max-lg:max-w-xl lg:grid-cols-[1.04fr_1fr] lg:gap-12 lg:py-16">
           <div>
             <p className="eyebrow">For FMCG distributors in India</p>
             <h1>

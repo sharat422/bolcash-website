@@ -37,6 +37,8 @@ test("the homepage shows a pre-launch demo with labelled sample amounts", async 
     /Know what’s paid\.\s*Know what’s due\./,
   );
   await expect(page.getByText("Launching early January 2027")).toBeVisible();
+  await expect(page.locator(".hero img")).toHaveCount(0);
+  await expect(page.locator(".hero figure")).toContainText("₹2,500");
   await expect(page.locator("figcaption")).toContainText("Preview");
   await expect(page.locator("figcaption")).toContainText("₹48,500");
   await expect(

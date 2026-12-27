@@ -8,7 +8,7 @@ const payment = 6000;
 const due = bill - payment;
 const cash = 18500;
 const upi = 24000 + payment;
-export const collection = { cash, upi, total: cash + upi };
+export const collection = { cash, upi, total: cash + upi, bill, payment, due };
 
 const steps = [
   {
