@@ -3,16 +3,16 @@
 /* Colour tokens. Light is default; dark follows the phone setting (no JS). */
 :root {
   color-scheme: light dark;
-  --canvas: #fffdf8;
+  --canvas: #fffaf3;
   --surface: #ffffff;
-  --surface-2: #f5f1e8;
+  --surface-2: #fff1e0;
   --ink: #1c1917;
   --muted: #57534e;
   --line: #d6d3d1;
-  --primary: #166534;
-  --primary-strong: #14532d;
+  --primary: #4f46e5;
+  --primary-strong: #3730a3;
   --on-primary: #ffffff;
-  --accent: #b45309;
+  --accent: #d66901;
   --on-accent: #ffffff;
 }
 @media (prefers-color-scheme: dark) {

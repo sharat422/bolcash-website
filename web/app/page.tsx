@@ -13,25 +13,24 @@ import {
   organizationJsonLd,
   softwareApplicationJsonLd,
 } from "@/lib/seo";
-import { LAUNCH } from "@/lib/site";
 
 const tagline =
-  "For FMCG distributors in India: beat ledgers, collections, and a daily close that reconciles cash, UPI and credit.";
+  "End-to-end cash management for FMCG distributors, agencies and manufacturers in India: beat-wise ledger, credit billing, collections, promise-to-pay and a daily cash close that reconciles cash, UPI and credit.";
 
 const base = pageMeta({
   slug: "",
-  title: "Bolcash — bookkeeping app for FMCG distributors in India",
+  title: "Bolcash — cash management for FMCG distributors in India",
   description:
-    "Bookkeeping app for FMCG distributors in India: beat ledgers, beat collections, UPI reconciliation, GST invoices with Tally export, stock basics, and a daily close that reconciles cash, UPI and credit.",
+    "Cash management for FMCG distributors in India: beat-wise ledger, credit billing, collections, promise-to-pay, voice entry, bill scan, GST invoices with Tally export, and daily cash close.",
   keywords: HOME_KEYWORDS,
 });
 
 export const metadata: Metadata = {
   ...base,
-  title: { absolute: "Bolcash — bookkeeping app for FMCG distributors in India" },
+  title: { absolute: "Bolcash — cash management for FMCG distributors in India" },
   openGraph: {
     ...base.openGraph,
-    title: "Bolcash — bookkeeping app for FMCG distributors in India",
+    title: "Bolcash — cash management for FMCG distributors in India",
     description: tagline,
   },
 };
@@ -43,51 +42,53 @@ export default function Home() {
       <JsonLd data={organizationJsonLd()} />
       <JsonLd data={faqJsonLd()} />
 
-      <section>
-        <Badge tone="accent">Launching {LAUNCH}</Badge>
-        <h1 className="mt-3 text-3xl font-bold md:text-4xl">
-          Bolcash — the bookkeeping app for FMCG distributors in India
+      <section className="rounded-2xl bg-surface-2 p-6 md:p-10">
+        <Badge tone="accent">Founding distributors</Badge>
+        <h1 className="mt-4 max-w-3xl text-3xl font-bold md:text-5xl">
+          Close every beat&apos;s cash tonight. Know who owes what tomorrow.
         </h1>
-        <p className="mt-3 text-lg text-muted">{tagline}</p>
-        <div className="mt-5">
-          <Button href="#waitlist">Join the waitlist</Button>
+        <p className="mt-4 max-w-3xl text-lg text-muted">{tagline}</p>
+        <div className="mt-6 flex flex-wrap gap-3">
+          <Button href="#waitlist">Request a founding distributor demo</Button>
+          <Button href="#workflow" variant="outline">See the daily workflow</Button>
         </div>
-      </section>
-
-      <section className="mt-12">
-        <h2 className="text-2xl font-bold">Who it is for</h2>
-        <p className="mt-3 text-lg">FMCG distributors.</p>
-        <p className="mt-3">
-          Also distributors, agencies, FMCG and wholesale businesses, retailers, manufacturers,
-          service businesses, restaurants and e-commerce sellers.{" "}
-          <Link href="/business/" className="inline-flex min-h-11 items-center underline">
-            See all business types
-          </Link>
+        <p className="mt-4 text-sm text-muted">
+          Tally stays. Bolcash runs the beat day: billing, collections, promises and cash close.
         </p>
       </section>
 
-      <section className="mt-12">
-        <h2 className="text-2xl font-bold">What Bolcash does</h2>
-        <div className="mt-4 grid gap-4 md:grid-cols-3">
-          <FeatureCard title="Beat/route ledger">
-            One ledger per beat. Staff see only their own beat.
-          </FeatureCard>
-          <FeatureCard title="Beat collections">
-            Record who paid, on which bill, and what is still due.
-          </FeatureCard>
-          <FeatureCard title="Daily close">
-            Cash, UPI, credit given and credit collected, reconciled at the end of the day.
-          </FeatureCard>
-          <FeatureCard title="Bills and schemes">
-            Item bills with your schemes applied, and stock for the godown and each van.
-          </FeatureCard>
-          <FeatureCard title="WhatsApp statements">
-            Send retailers a statement or reminder. Works in Hindi, Telugu and more.
-          </FeatureCard>
-          <FeatureCard title="GST and CA export">
-            GST invoices with an export for your CA and Tally.
-          </FeatureCard>
+      <section id="workflow" className="mt-14 scroll-mt-20">
+        <h2 className="text-2xl font-bold">See the work, not just a feature list</h2>
+        <p className="mt-2 text-muted">One distributor day, end to end.</p>
+        <div className="mt-5 grid gap-4 md:grid-cols-4">
+          <FeatureCard title="1. Beat ledger">Retailers by beat. Staff see only their own beat; balances stay separate.</FeatureCard>
+          <FeatureCard title="2. Credit billing">Bill the retailer, record part-payment against the exact bill.</FeatureCard>
+          <FeatureCard title="3. Collections + promises">Cash/UPI collected, promise-to-pay date set for the balance.</FeatureCard>
+          <FeatureCard title="4. Daily cash close">Cash, UPI, credit given and collected reconciled every evening.</FeatureCard>
         </div>
+      </section>
+
+      <section className="mt-14">
+        <h2 className="text-2xl font-bold">Zero-typing entry</h2>
+        <div className="mt-5 grid gap-4 md:grid-cols-2">
+          <FeatureCard title="🎤 Voice entry">Speak the entry — retailer, amount, promise date. Bolcash records it for confirmation.</FeatureCard>
+          <FeatureCard title="📸 Scan bill">Photograph a bill. Amount, date and GST details are read for you to confirm.</FeatureCard>
+        </div>
+      </section>
+
+      <section className="mt-14 rounded-2xl border border-line bg-surface p-6 md:p-8">
+        <h2 className="text-2xl font-bold">Start with a 7-day parallel run</h2>
+        <p className="mt-3 text-lg text-muted">
+          Paper and Tally continue. Bolcash runs beside them on one beat. Compare cash, dues and
+          promises every evening — switch only when the numbers match. We help set up your
+          retailers from your Excel, Tally export or beat book.
+        </p>
+        <div className="mt-5"><Button href="#waitlist">Be a founding distributor</Button></div>
+      </section>
+
+      <section className="mt-14">
+        <h2 className="text-2xl font-bold">Who it is for</h2>
+        <p className="mt-3 text-lg">FMCG distributors, agencies and manufacturers with salesmen on beats and retailers on credit.</p>
       </section>
 
       <section className="mt-12">
@@ -103,16 +104,16 @@ export default function Home() {
       </section>
 
       <section id="waitlist" className="mt-12 scroll-mt-20 rounded-lg bg-surface-2 p-6">
-        <h2 className="text-2xl font-bold">Join the waitlist</h2>
-        <p className="mt-2 text-muted">We will message you when Bolcash launches in {LAUNCH}.</p>
+        <h2 className="text-2xl font-bold">Request a founding distributor demo</h2>
+        <p className="mt-2 text-muted">Tell us about your beats. We will message you to plan a demo and a 7-day parallel run.</p>
         <div className="mt-4">
           <WaitlistForm source="home" />
           <noscript>
-            <p className="mt-3 font-semibold">Please turn on JavaScript to join the waitlist.</p>
+            <p className="mt-3 font-semibold">Please turn on JavaScript to request a demo.</p>
           </noscript>
         </div>
         <p className="mt-4 text-sm text-muted">
-          We use your details only to contact you about the launch.
+          We use your details only to contact you about the demo.
         </p>
         <Link
           href="/privacy/"

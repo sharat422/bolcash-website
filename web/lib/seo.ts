@@ -111,9 +111,9 @@ export const FAQ_ITEMS: { question: string; answer: string }[] = [
       "The owner sees everything. An accountant has a view-only login that can read and export. Staff add entries, and staff on a beat see only the beats assigned to them.",
   },
   {
-    question: "When does Bolcash launch, and what does it cost?",
+    question: "How do I start with Bolcash?",
     answer:
-      "Bolcash launches in early January 2027. Join the waitlist and we will message you when it launches, with the price.",
+      "Request a founding distributor demo. We plan a 7-day parallel run on one beat — paper and Tally continue while you compare cash, dues and promises every evening.",
   },
   {
     question: "Which businesses is Bolcash for?",
@@ -131,7 +131,7 @@ export function softwareApplicationJsonLd() {
     applicationCategory: "BusinessApplication",
     operatingSystem: "Android, iOS",
     description:
-      "Bookkeeping app for FMCG distributors in India: beat ledgers, beat collections, UPI reconciliation, GST invoices with Tally export, stock basics, and a daily close that reconciles cash, UPI and credit.",
+      "Cash management for FMCG distributors in India: beat-wise ledger, credit billing, collections, promise-to-pay, voice entry, bill scan, GST invoices with Tally export, and daily cash close.",
     inLanguage: ["en", "hi", "te", "ta", "kn", "ml", "mr", "gu", "bn", "pa"],
     author: { "@type": "Organization", name: "Bolcash", url: SITE_URL },
   };

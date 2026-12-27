@@ -1,5 +1,5 @@
 import { renderSVG } from "uqr";
-import { pageUrl, LAUNCH, SITE_URL } from "@/lib/site";
+import { pageUrl, SITE_URL } from "@/lib/site";
 import { APP_STORE_URL, PLAY_URL } from "@/lib/stores";
 import { Button } from "./Button";
 
@@ -35,18 +35,18 @@ export function DownloadCTA({
   return (
     <section id="download" className="mt-12 rounded-lg bg-surface-2 p-6">
       <h2 className="text-2xl font-bold">
-        {live ? "Download BolCash" : `BolCash launches in ${LAUNCH}`}
+        {live ? "Download BolCash" : "Be a founding distributor"}
       </h2>
       {!live && (
         <p className="mt-2 text-muted">
-          The app is not available to download yet. Join the waitlist and we will message you.
+          Request a demo and start with a 7-day parallel run on one beat. Tally stays.
         </p>
       )}
       <div className="mt-4 flex flex-col gap-6 sm:flex-row sm:items-center">
         <div className="flex flex-col gap-3 sm:flex-1">
           {playStore && <Button href={`/go/play?src=${src}`}>Get it on Google Play</Button>}
           {appStore && <Button href={`/go/appstore?src=${src}`}>Download on the App Store</Button>}
-          {!live && <Button href="/#waitlist">Join the waitlist</Button>}
+          {!live && <Button href="/#waitlist">Request a demo</Button>}
           <Button href={share} variant="outline" external>
             Share on WhatsApp
           </Button>
