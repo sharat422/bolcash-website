@@ -148,15 +148,3 @@ export function organizationJsonLd() {
       "Bolcash is a bookkeeping app for FMCG distributors in India: beat ledgers, collections, and a daily close that reconciles cash, UPI and credit.",
   };
 }
-
-export function faqJsonLd() {
-  return {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: FAQ_ITEMS.map((f) => ({
-      "@type": "Question",
-      name: f.question,
-      acceptedAnswer: { "@type": "Answer", text: f.answer },
-    })),
-  };
-}

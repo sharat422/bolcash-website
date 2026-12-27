@@ -1,5 +1,6 @@
 import { Breadcrumbs } from "@/components/Breadcrumbs";
-import { Callout } from "@/components/Callout";
+import { Icon } from "@/components/Icon";
+import { LAUNCH } from "@/lib/site";
 import { DownloadCTA } from "@/components/DownloadCTA";
 import { FeatureCard } from "@/components/FeatureCard";
 import { pageMeta } from "@/lib/meta";
@@ -22,35 +23,51 @@ export default function Features() {
           { name: "Features", href: "/features/" },
         ]}
       />
-      <h1 className="mt-2 text-3xl font-bold md:text-4xl">BolCash features</h1>
-      <p className="mt-3 text-lg text-muted">
-        BolCash helps you keep your shop&apos;s and your route&apos;s records on your phone, not on
-        paper.
-      </p>
-
-      <div className="mt-6">
-        <Callout tone="warning" title="App not launched yet">
-          This page says what BolCash is built to do.
-        </Callout>
-      </div>
+      <section className="mt-5 rounded-3xl bg-surface-2 p-6 sm:p-10">
+        <p className="eyebrow">Launching {LAUNCH}</p>
+        <h1 className="section-title">BolCash features</h1>
+        <p className="mt-4 max-w-2xl text-lg text-muted">
+          Follow a retailer’s bill from the first sale to the evening cash count. Explore how
+          Bolcash helps your team on the road and your accountant in the office.
+        </p>
+        <nav aria-label="Browse features" className="mt-5 flex flex-wrap gap-x-6">
+          {[
+            ["billing", "Bills and stock"],
+            ["accounts", "Accounts"],
+            ["voice", "Voice and offline"],
+            ["reminders", "Reminders"],
+            ["reports", "Team and reports"],
+          ].map(([id, name]) => (
+            <a
+              key={name}
+              className="inline-flex min-h-11 items-center gap-1 font-semibold text-primary hover:underline"
+              href={`#${id}`}
+            >
+              {name} <Icon name="down" size={15} />
+            </a>
+          ))}
+        </nav>
+      </section>
 
       <h2 className="mt-10 text-2xl font-bold">For beats and routes</h2>
       <div className="mt-4 grid gap-4 sm:grid-cols-3">
-        <FeatureCard title="Beat or route ledger">
+        <FeatureCard title="Beat or route ledger" icon={<Icon name="store" size={24} />}>
           A separate ledger for each beat or route — one salesman&apos;s collections never mix with
           another&apos;s.
         </FeatureCard>
-        <FeatureCard title="Beat collections">
+        <FeatureCard title="Beat collections" icon={<Icon name="check" size={24} />}>
           Collections matched to the retailer&apos;s bill, including UPI payments, reconciled by
           hand against the bill. Bolcash never holds or moves your money.
         </FeatureCard>
-        <FeatureCard title="Reconcile the daily close">
-          Cash collected matched to what was written down, before the day ends — a reconciling close
-          for each beat.
+        <FeatureCard title="Reconcile the daily close" icon={<Icon name="calendar" size={24} />}>
+          Compare the cash in hand with the collections you recorded. Check UPI payments and
+          outstanding credit for each beat.
         </FeatureCard>
       </div>
 
-      <h2 className="mt-10 text-2xl font-bold">Bills, schemes and stock</h2>
+      <h2 id="billing" className="mt-10 text-2xl font-bold">
+        Bills, schemes and stock
+      </h2>
       <div className="mt-4 grid gap-4 sm:grid-cols-2">
         <FeatureCard title="Item bills with schemes">
           Make a bill for a retailer. Your schemes are applied on the bill, and the amount goes to
@@ -61,7 +78,9 @@ export default function Features() {
         </FeatureCard>
       </div>
 
-      <h2 className="mt-10 text-2xl font-bold">For your CA</h2>
+      <h2 id="accounts" className="mt-10 text-2xl font-bold">
+        For your CA
+      </h2>
       <div className="mt-4 grid gap-4 sm:grid-cols-2">
         <FeatureCard title="GST invoices and CA/Tally export">
           GST invoices, credit notes and GST reports, with export for your CA and Tally.
@@ -78,7 +97,9 @@ export default function Features() {
         </FeatureCard>
       </div>
 
-      <h2 className="mt-10 text-2xl font-bold">Talk to it, in your language</h2>
+      <h2 id="voice" className="mt-10 text-2xl font-bold">
+        Talk to it, in your language
+      </h2>
       <div className="mt-4 grid gap-4 sm:grid-cols-2">
         <FeatureCard title="Voice entry">
           Say an entry aloud. Bolcash reads it, and you check it before it is saved.
@@ -96,7 +117,9 @@ export default function Features() {
         </FeatureCard>
       </div>
 
-      <h2 className="mt-10 text-2xl font-bold">Retailer statements and reminders</h2>
+      <h2 id="reminders" className="mt-10 text-2xl font-bold">
+        Retailer statements and reminders
+      </h2>
       <div className="mt-4 grid gap-4 sm:grid-cols-2">
         <FeatureCard title="Statements and reminders">
           Send a retailer their statement or a payment reminder on WhatsApp or SMS.
@@ -111,7 +134,9 @@ export default function Features() {
         </FeatureCard>
       </div>
 
-      <h2 className="mt-10 text-2xl font-bold">For every business</h2>
+      <h2 id="reports" className="mt-10 text-2xl font-bold">
+        For every business
+      </h2>
       <div className="mt-4 grid gap-4 sm:grid-cols-2">
         <FeatureCard title="Income and expenses">
           Record the money coming in and going out.

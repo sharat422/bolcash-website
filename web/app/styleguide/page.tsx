@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Badge } from "@/components/Badge";
+import { BeatTour } from "@/components/BeatTour";
+import { CollectionPreview } from "@/components/CollectionPreview";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { BusinessTile } from "@/components/BusinessTile";
 import { Button } from "@/components/Button";
@@ -23,6 +25,10 @@ export const metadata: Metadata = {
 
 const colours = [
   "canvas",
+  "saffron",
+  "gold",
+  "positive",
+  "positive-soft",
   "surface",
   "surface-2",
   "ink",
@@ -67,6 +73,12 @@ export default function Styleguide() {
         </ul>
       </Section>
 
+      <Section title="Collection preview">
+        <div className="mx-auto mb-20 mt-10 max-w-md">
+          <CollectionPreview />
+        </div>
+      </Section>
+      <BeatTour />
       <Section title="Type">
         <p className="text-muted">Noto Sans + Noto Sans Devanagari</p>
         <ul className="mt-3 space-y-3">

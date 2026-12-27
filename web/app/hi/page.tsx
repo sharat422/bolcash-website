@@ -22,7 +22,7 @@ export default function HindiHome() {
         वसूली बिल के साथ लिखिए, और दिन के अंत में नकद, UPI और उधार का हिसाब मिलाइए।
       </p>
       <div className="mt-5 flex flex-col gap-3 sm:flex-row">
-        <Button href="/#waitlist">वेटलिस्ट में जुड़ें</Button>
+        <Button href="/#waitlist">डेमो के लिए अनुरोध करें</Button>
         <Button href="/features/" variant="outline">
           फ़ीचर देखें (English)
         </Button>

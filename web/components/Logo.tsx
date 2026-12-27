@@ -12,7 +12,7 @@ export function Logo() {
       alt="Bolcash"
       width={800}
       height={261}
-      className="h-9 w-auto"
+      className="h-auto w-24 sm:w-32"
       priority
     />
   );

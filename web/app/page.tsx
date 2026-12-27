@@ -1,134 +1,219 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { Badge } from "@/components/Badge";
+import { BeatTour } from "@/components/BeatTour";
 import { Button } from "@/components/Button";
-import { FeatureCard } from "@/components/FeatureCard";
+import { CollectionPreview } from "@/components/CollectionPreview";
+import { FAQ } from "@/components/FAQ";
+import { Icon } from "@/components/Icon";
 import { JsonLd } from "@/components/JsonLd";
 import { WaitlistForm } from "@/components/WaitlistForm";
 import { pageMeta } from "@/lib/meta";
-import {
-  FAQ_ITEMS,
-  HOME_KEYWORDS,
-  faqJsonLd,
-  organizationJsonLd,
-  softwareApplicationJsonLd,
-} from "@/lib/seo";
+import { LAUNCH } from "@/lib/site";
+import { DEMO_TEXT } from "@/lib/waitlist";
+import { FAQ_ITEMS, HOME_KEYWORDS, organizationJsonLd, softwareApplicationJsonLd } from "@/lib/seo";
 
-const tagline =
-  "End-to-end cash management for FMCG distributors, agencies and manufacturers in India: beat-wise ledger, credit billing, collections, promise-to-pay and a daily cash close that reconciles cash, UPI and credit.";
-
-const base = pageMeta({
-  slug: "",
-  title: "Bolcash — cash management for FMCG distributors in India",
-  description:
-    "Cash management for FMCG distributors in India: beat-wise ledger, credit billing, collections, promise-to-pay, voice entry, bill scan, GST invoices with Tally export, and daily cash close.",
-  keywords: HOME_KEYWORDS,
-});
-
+const title = "Bolcash — cash management for FMCG distributors in India";
 export const metadata: Metadata = {
-  ...base,
-  title: { absolute: "Bolcash — cash management for FMCG distributors in India" },
-  openGraph: {
-    ...base.openGraph,
-    title: "Bolcash — cash management for FMCG distributors in India",
-    description: tagline,
-  },
+  ...pageMeta({
+    slug: "",
+    title,
+    description:
+      "Track retailer bills, cash and UPI collections, payment promises and daily balances by beat with Bolcash, a khata app for FMCG distributors in India.",
+    keywords: HOME_KEYWORDS,
+  }),
+  title: { absolute: title },
 };
+
+const benefits = [
+  ["offline", "Works offline", "Sync when connected"],
+  ["languages", "Indian languages", "Speak or type entries"],
+  ["export", "Tally export", "Share records with your CA"],
+  ["shield", "No bank login", "Your money stays with you"],
+] as const;
+
+const entryMethods = [
+  [
+    "mic",
+    "Voice entry",
+    "“Meena Stores paid six thousand by UPI.”",
+    "Say the shop name, amount and payment method. Check the entry before you save it.",
+  ],
+  [
+    "scan",
+    "Bill scanning",
+    "A paper bill arrives with the delivery.",
+    "Take a photo and check the amount, date and GST details Bolcash reads from the bill.",
+  ],
+  [
+    "chat",
+    "Ask Bolcash",
+    "“Who promised to pay on Friday?”",
+    "Ask about your collections and outstanding dues. The assistant can read your khata but cannot change it.",
+  ],
+] as const;
 
 export default function Home() {
   return (
-    <>
+    <div className="landing">
       <JsonLd data={softwareApplicationJsonLd()} />
       <JsonLd data={organizationJsonLd()} />
-      <JsonLd data={faqJsonLd()} />
-
-      <section className="rounded-2xl bg-surface-2 p-6 md:p-10">
-        <Badge tone="accent">Founding distributors</Badge>
-        <h1 className="mt-4 max-w-3xl text-3xl font-bold md:text-5xl">
-          Close every beat&apos;s cash tonight. Know who owes what tomorrow.
-        </h1>
-        <p className="mt-4 max-w-3xl text-lg text-muted">{tagline}</p>
-        <div className="mt-6 flex flex-wrap gap-3">
-          <Button href="#waitlist">Request a founding distributor demo</Button>
-          <Button href="#workflow" variant="outline">See the daily workflow</Button>
-        </div>
-        <p className="mt-4 text-sm text-muted">
-          Tally stays. Bolcash runs the beat day: billing, collections, promises and cash close.
-        </p>
-      </section>
-
-      <section id="workflow" className="mt-14 scroll-mt-20">
-        <h2 className="text-2xl font-bold">See the work, not just a feature list</h2>
-        <p className="mt-2 text-muted">One distributor day, end to end.</p>
-        <div className="mt-5 grid gap-4 md:grid-cols-4">
-          <FeatureCard title="1. Beat ledger">Retailers by beat. Staff see only their own beat; balances stay separate.</FeatureCard>
-          <FeatureCard title="2. Credit billing">Bill the retailer, record part-payment against the exact bill.</FeatureCard>
-          <FeatureCard title="3. Collections + promises">Cash/UPI collected, promise-to-pay date set for the balance.</FeatureCard>
-          <FeatureCard title="4. Daily cash close">Cash, UPI, credit given and collected reconciled every evening.</FeatureCard>
-        </div>
-      </section>
-
-      <section className="mt-14">
-        <h2 className="text-2xl font-bold">Zero-typing entry</h2>
-        <div className="mt-5 grid gap-4 md:grid-cols-2">
-          <FeatureCard title="🎤 Voice entry">Speak the entry — retailer, amount, promise date. Bolcash records it for confirmation.</FeatureCard>
-          <FeatureCard title="📸 Scan bill">Photograph a bill. Amount, date and GST details are read for you to confirm.</FeatureCard>
-        </div>
-      </section>
-
-      <section className="mt-14 rounded-2xl border border-line bg-surface p-6 md:p-8">
-        <h2 className="text-2xl font-bold">Start with a 7-day parallel run</h2>
-        <p className="mt-3 text-lg text-muted">
-          Paper and Tally continue. Bolcash runs beside them on one beat. Compare cash, dues and
-          promises every evening — switch only when the numbers match. We help set up your
-          retailers from your Excel, Tally export or beat book.
-        </p>
-        <div className="mt-5"><Button href="#waitlist">Be a founding distributor</Button></div>
-      </section>
-
-      <section className="mt-14">
-        <h2 className="text-2xl font-bold">Who it is for</h2>
-        <p className="mt-3 text-lg">FMCG distributors, agencies and manufacturers with salesmen on beats and retailers on credit.</p>
-      </section>
-
-      <section className="mt-12">
-        <h2 className="text-2xl font-bold">Questions distributors ask</h2>
-        <div className="mt-4 space-y-6">
-          {FAQ_ITEMS.map((f) => (
-            <div key={f.question}>
-              <h3 className="text-lg font-semibold">{f.question}</h3>
-              <p className="mt-1 text-muted">{f.answer}</p>
+      <section className="hero">
+        <div className="site-width grid items-center gap-10 pb-20 pt-8 sm:max-lg:max-w-xl lg:grid-cols-[1.04fr_1fr] lg:gap-12 lg:pb-24 lg:pt-18">
+          <div>
+            <p className="eyebrow">For FMCG distributors in India</p>
+            <h1>
+              Know what’s paid.
+              <br />
+              Know what’s{" "}
+              <span className="relative inline-block text-saffron">
+                due.
+                <svg
+                  aria-hidden="true"
+                  className="absolute -bottom-[.13em] -left-[4%] w-[108%] text-gold"
+                  viewBox="0 0 170 16"
+                >
+                  <path fill="currentColor" d="M1 11Q64-8 166 7q6 2 0 4Q82 5 5 16Z" />
+                </svg>
+              </span>
+            </h1>
+            <p className="max-w-lg text-base text-muted sm:text-lg lg:text-xl">
+              Track bills, cash and UPI collections in a separate khata for each beat. See who still
+              owes you at the end of the day.
+            </p>
+            <div className="mt-7 flex flex-wrap items-center gap-2 sm:gap-4">
+              <Button href="#waitlist" className="gap-2 py-3 max-sm:px-2.5 max-sm:text-sm">
+                Request a demo{" "}
+                <span className="hidden min-[350px]:block">
+                  <Icon name="arrow" size={18} />
+                </span>
+              </Button>
+              <a
+                href="#workflow"
+                className="inline-flex min-h-12 items-center justify-center gap-1.5 rounded-md border border-line bg-surface px-2 text-sm font-semibold hover:border-primary sm:px-5 sm:py-3 sm:text-base"
+              >
+                How it works{" "}
+                <span className="hidden min-[350px]:block">
+                  <Icon name="down" size={17} />
+                </span>
+              </a>
             </div>
+            <p className="mt-5 flex items-center gap-2 text-sm text-muted">
+              <Icon name="calendar" size={17} />
+              Launching {LAUNCH}
+            </p>
+          </div>
+          <CollectionPreview />
+        </div>
+      </section>
+      <div className="border-y border-line bg-surface">
+        <ul className="site-width grid grid-cols-2 gap-y-6 py-7 lg:grid-cols-4 lg:divide-x lg:divide-line lg:py-9">
+          {benefits.map(([icon, label, caption]) => (
+            <li
+              key={label}
+              className="flex flex-col gap-2 px-2 sm:flex-row sm:items-center sm:gap-4 lg:justify-center"
+            >
+              <span className="text-primary">
+                <Icon name={icon} size={30} />
+              </span>
+              <div>
+                <p className="font-bold tracking-tight lg:text-lg">{label}</p>
+                <p className="text-sm text-muted">{caption}</p>
+              </div>
+            </li>
           ))}
-        </div>
-      </section>
-
-      <section id="waitlist" className="mt-12 scroll-mt-20 rounded-lg bg-surface-2 p-6">
-        <h2 className="text-2xl font-bold">Request a founding distributor demo</h2>
-        <p className="mt-2 text-muted">Tell us about your beats. We will message you to plan a demo and a 7-day parallel run.</p>
-        <div className="mt-4">
-          <WaitlistForm source="home" />
-          <noscript>
-            <p className="mt-3 font-semibold">Please turn on JavaScript to request a demo.</p>
-          </noscript>
-        </div>
-        <p className="mt-4 text-sm text-muted">
-          We use your details only to contact you about the demo.
-        </p>
-        <Link
-          href="/privacy/"
-          className="inline-flex min-h-11 items-center text-sm text-muted underline"
-        >
-          Privacy policy
-        </Link>
-      </section>
-
-      <section className="mt-12">
-        <h2 className="text-2xl font-bold">What Bolcash does not do</h2>
-        <p className="mt-3 text-lg">
-          No bank login. No money movement. Your data and export are always free.
-        </p>
-      </section>
-    </>
+        </ul>
+      </div>
+      <div className="site-width">
+        <BeatTour />
+        <section className="border-t border-line py-14 lg:py-20">
+          <p className="eyebrow">On the beat</p>
+          <h2 className="section-title">Less typing at the counter</h2>
+          <div className="mt-8 grid gap-8 md:grid-cols-3 lg:gap-14">
+            {entryMethods.map(([icon, label, example, copy]) => (
+              <div key={label}>
+                <h3 className="flex items-center gap-3 font-semibold text-primary">
+                  <Icon name={icon} size={22} />
+                  {label}
+                </h3>
+                <p className="my-3 text-xl font-bold tracking-tight lg:text-2xl">{example}</p>
+                <p className="text-muted">{copy}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+        <section className="grid items-start gap-8 border-t border-line py-14 lg:grid-cols-[2fr_3fr] lg:gap-20 lg:py-20">
+          <div>
+            <p className="eyebrow">Business types</p>
+            <h2 className="section-title">How do you sell?</h2>
+            <div className="mt-6 divide-y divide-line">
+              {[
+                ["distributor", "Distributors", "Match each payment to a retailer’s bill."],
+                ["agency", "Agencies", "Follow up on late payments by party."],
+                ["wholesale", "Wholesalers", "Keep track of stock and buyer balances."],
+                ["manufacturing", "Manufacturers", "Review dealer dues alongside stock."],
+              ].map(([slug, name, detail]) => (
+                <a
+                  key={slug}
+                  href={`/business/${slug}/`}
+                  className="flex items-center justify-between gap-3 py-4 hover:text-primary"
+                >
+                  <div>
+                    <h3 className="font-bold">{name}</h3>
+                    <p className="text-sm text-muted">{detail}</p>
+                  </div>
+                  <Icon name="arrow" />
+                </a>
+              ))}
+            </div>
+            <Link
+              href="/business/"
+              className="inline-flex min-h-11 items-center font-semibold text-primary hover:underline"
+            >
+              All business types
+            </Link>
+          </div>
+          <FAQ items={FAQ_ITEMS.map((f) => ({ q: f.question, a: f.answer }))} />
+        </section>
+        <section className="grid items-center gap-6 rounded-3xl bg-surface-2 p-5 sm:p-9 lg:grid-cols-2 lg:gap-16 lg:p-14">
+          <div>
+            <p className="eyebrow">Founding distributors</p>
+            <h2 className="section-title">Try Bolcash on one beat</h2>
+            <p className="mt-5 text-lg">
+              Request a demo and we’ll message you to plan a 7-day parallel run.
+            </p>
+            <ul className="my-6 space-y-4">
+              {[
+                "Start with retailers from Excel, a Tally export or your beat book.",
+                "Keep using paper and Tally while you compare cash, dues and payment promises each evening.",
+                "Switch when the numbers match.",
+              ].map((line) => (
+                <li key={line} className="flex gap-3">
+                  <span className="mt-1 text-positive">
+                    <Icon name="check" />
+                  </span>
+                  {line}
+                </li>
+              ))}
+            </ul>
+            <p className="text-sm text-muted">
+              No bank login. No money movement. Your data and export are always free.
+            </p>
+          </div>
+          <div id="waitlist" className="min-w-0 scroll-mt-3 rounded-lg bg-surface p-5 sm:p-8">
+            <h3 className="mb-5 text-2xl font-bold tracking-tight">Request a demo</h3>
+            <WaitlistForm source="home-demo" text={DEMO_TEXT} />
+            <noscript>
+              <p className="mt-3 font-semibold">Please turn on JavaScript to request a demo.</p>
+            </noscript>
+            <Link
+              href="/privacy/"
+              className="mt-2 inline-flex min-h-11 items-center text-sm text-muted underline"
+            >
+              Privacy policy
+            </Link>
+          </div>
+        </section>
+      </div>
+    </div>
   );
 }
