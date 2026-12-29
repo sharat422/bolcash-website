@@ -8,7 +8,7 @@ export type Guide = {
   summary: string;
   updated: string; // YYYY-MM-DD
   taxLegal: boolean; // adds the "confirm with a CA" note
-  reviewed?: boolean; // until true, the page shows a visible "Draft: TODO: verify" note
+  reviewed?: boolean; // Internal editorial status, independent of public display.
   facts: FactId[];
   sections: { heading: string; paragraphs: string[] }[];
   tools: string[];

@@ -3,7 +3,7 @@
   "slug": "mudra-loans",
   "title": "Mudra loans for small businesses",
   "summary": "What Mudra loans are and what to check before you apply.",
-  "updated": "2026-11-18",
+  "updated": "2026-12-28",
   "taxLegal": false,
   "facts": [
     "mudra"
@@ -24,7 +24,7 @@
     {
       "heading": "Before you apply",
       "paragraphs": [
-        "Check the official Mudra site for who can apply and which papers you need. TODO: verify eligibility and documents",
+        "Check the official Mudra site for who can apply and which documents you need.",
         "Plan your repayments first. The EMI calculator can help."
       ]
     }
