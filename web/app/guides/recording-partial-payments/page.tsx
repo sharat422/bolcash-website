@@ -1,13 +1,16 @@
-import type { Metadata } from "next";
+import { DownloadCTA } from "@/components/DownloadCTA";
+import { pageMeta } from "@/lib/meta";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { LastUpdated } from "@/components/LastUpdated";
 import article from "../../../../content/articles/recording-partial-payments.json";
 
-export const metadata: Metadata = {
-  title: `${article.title} | Bolcash`,
+const slug = "guides/recording-partial-payments";
+export const metadata = pageMeta({
+  slug,
+  title: "How to record partial payments and goods returns",
   description:
-    "A fictional worked example showing how to record a partial payment and an accepted goods return separately.",
-};
+    "See how a distributor can record a retailer’s partial payment and goods return separately, then check the outstanding balance with a worked example.",
+});
 
 export default function PartialPaymentsGuide() {
   return (
@@ -32,6 +35,7 @@ export default function PartialPaymentsGuide() {
           authority.
         </p>
       </section>
+      <DownloadCTA slug={slug} title={article.title} />
     </article>
   );
 }

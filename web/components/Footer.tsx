@@ -40,7 +40,10 @@ export function Footer() {
             A beat-wise khata for FMCG distributors in India.
           </p>
         </div>
-        <Links title="Explore" items={sections} />
+        <Links
+          title="Explore"
+          items={[...sections, { label: "Download Bolcash", href: "/download/" }]}
+        />
         <Links title="About and legal" items={legal} />
 
         <div>

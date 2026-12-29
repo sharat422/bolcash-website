@@ -1,3 +1,4 @@
+import { PLAY_URL } from "@/lib/stores";
 import Link from "next/link";
 import { Badge } from "./Badge";
 import { Button } from "./Button";
@@ -10,6 +11,7 @@ export type LocalHomeText = {
   h1: string;
   tagline: string;
   join: string;
+  play: string;
   whoTitle: string;
   who: string;
   doesTitle: string;
@@ -41,7 +43,8 @@ export function LocalHome({
         <Badge tone="accent">{t.badge}</Badge>
         <h1 className="mt-3 text-3xl font-bold md:text-4xl">{t.h1}</h1>
         <p className="mt-3 text-lg text-muted">{t.tagline}</p>
-        <div className="mt-5">
+        <div className="mt-5 flex flex-wrap gap-3">
+          {PLAY_URL && <Button href={PLAY_URL}>{t.play}</Button>}
           <Button href="#waitlist">{t.join}</Button>
         </div>
       </section>

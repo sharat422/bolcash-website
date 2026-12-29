@@ -12,43 +12,63 @@ const content = [
   "/about/",
 ];
 
-for (const path of content) {
-  test(`${path} ends with the call to action and shows no store link before launch`, async ({
-    page,
-  }) => {
+const play = "https://play.google.com/store/apps/details?id=com.syntaro.aismartcashbook";
+
+for (const path of [...content, "/guides/recording-partial-payments/"]) {
+  test(`${path} offers Android open testing, QR and WhatsApp sharing`, async ({ page }) => {
     await page.goto(path);
     const cta = page.locator("#download");
     await expect(cta).toHaveCount(1);
-    await expect(cta.getByRole("link", { name: "Request a demo" })).toHaveAttribute(
-      "href",
-      "/#waitlist",
-    );
+    await expect(
+      cta.getByRole("link", { name: "Join open testing on Google Play" }),
+    ).toHaveAttribute("href", /^\/go\/play\?src=.+/);
     await expect(cta.getByRole("link", { name: "Share on WhatsApp" })).toBeVisible();
-    await expect(page.locator('a[href^="/go/"]')).toHaveCount(0);
-    await expect(cta.getByRole("img", { name: /QR code/ })).toHaveCount(0);
+    await expect(cta.getByRole("img", { name: /QR code/ })).toBeVisible();
+    await expect(page.locator('a[href^="/go/appstore"]')).toHaveCount(0);
   });
 }
 
-test("home pages use the waitlist, not a download box", async ({ page }) => {
-  for (const path of ["/", "/hi/"]) {
+test("all homepage languages link to the same Play listing and each other", async ({ page }) => {
+  const paths = ["/", "/hi/", "/te/", "/kn/", "/ta/"];
+  for (const path of paths) {
     await page.goto(path);
-    await expect(page.locator("#download")).toHaveCount(0);
-    await expect(page.locator('a[href^="/go/"]')).toHaveCount(0);
+    await expect(page.locator("main").getByRole("link", { name: /Google Play/ })).toHaveAttribute(
+      "href",
+      play,
+    );
+    for (const alt of paths) {
+      const lang = alt === "/" ? "en" : alt.slice(1, 3);
+      await expect(page.locator(`head link[hreflang="${lang}-IN"]`)).toHaveAttribute(
+        "href",
+        "https://www.bolcash.com" + alt,
+      );
+    }
+    if (path === "/") {
+      const app = await page
+        .locator('script[type="application/ld+json"]')
+        .evaluateAll((nodes) =>
+          nodes
+            .map((node) => JSON.parse(node.textContent!))
+            .find((value) => value["@type"] === "SoftwareApplication"),
+        );
+      expect(app.downloadUrl).toBe(play);
+    }
   }
 });
 
-for (const [path, store] of [
-  ["/go/play/", "Google Play"],
-  ["/go/appstore/", "the App Store"],
-] as const) {
-  test(`${path} says the app is not there yet when no store URL is configured`, async ({
-    page,
-  }) => {
-    await page.goto(path);
-    await expect(page.getByRole("heading", { level: 1 })).toHaveText(
-      `BolCash is not on ${store} yet`,
-    );
-    await expect(page.locator('meta[http-equiv="refresh"]')).toHaveCount(0);
-    await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /noindex/);
-  });
-}
+test("the Play redirect and manual fallback target Bolcash", async ({ request }) => {
+  const response = await request.get("/go/play/?src=download-qr");
+  const html = await response.text();
+  expect(html).toContain(`http-equiv="refresh" content="0;url=${play}"`);
+  expect(html).toContain(`href="${play}"`);
+  expect(html).toContain('name="robots" content="noindex');
+});
+
+test("the App Store stays disabled", async ({ page }) => {
+  await page.goto("/go/appstore/");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText(
+    "BolCash is not on the App Store yet",
+  );
+  await expect(page.locator('meta[http-equiv="refresh"]')).toHaveCount(0);
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /noindex/);
+});

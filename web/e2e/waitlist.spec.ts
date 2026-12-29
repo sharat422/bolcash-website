@@ -31,12 +31,14 @@ async function fillForm(page: Page, phone = "98765 43210") {
   await page.getByLabel("I agree to be contacted about a Bolcash demo.").check();
 }
 
-test("the homepage shows a pre-launch demo with labelled sample amounts", async ({ page }) => {
+test("the homepage offers Android open testing and a demo with labelled sample amounts", async ({
+  page,
+}) => {
   await page.goto("/");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(
     /Know what’s paid\.\s*Know what’s due\./,
   );
-  await expect(page.getByText("Launching early January 2027")).toBeVisible();
+  await expect(page.getByRole("link", { name: "Join open testing on Google Play" })).toBeVisible();
   await expect(page.locator(".hero img")).toHaveCount(0);
   await expect(page.locator(".hero figure")).toContainText("₹2,500");
   await expect(page.locator("figcaption")).toContainText("Preview");
@@ -46,7 +48,6 @@ test("the homepage shows a pre-launch demo with labelled sample amounts", async 
   ).toBeVisible();
   const text = (await page.locator("main").innerText()).toLowerCase();
   for (const banned of ["coming soon", "testimonial", "rating"]) expect(text).not.toContain(banned);
-  await expect(page.getByRole("link", { name: "Get it on Google Play" })).toHaveCount(0);
   await page.locator("main").getByRole("link", { name: "Request a demo" }).click();
   await expect(page.locator("#wl-name")).toBeInViewport();
 });
@@ -124,7 +125,9 @@ test.describe("without JavaScript", () => {
     await page.goto("/");
     await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
     await expect(page.getByRole("radio", { name: "Daily close" })).toBeVisible();
-    await expect(page.getByText("Launching early January 2027").first()).toBeVisible();
+    await expect(
+      page.getByRole("link", { name: "Join open testing on Google Play" }).first(),
+    ).toBeVisible();
     // Playwright's text search skips <noscript>, so check the HTML and that it is displayed.
     expect(await page.content()).toContain("Please turn on JavaScript to request a demo.");
     expect(

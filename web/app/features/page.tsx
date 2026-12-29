@@ -1,6 +1,6 @@
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Icon } from "@/components/Icon";
-import { LAUNCH } from "@/lib/site";
+import { PLAY_URL } from "@/lib/stores";
 import { DownloadCTA } from "@/components/DownloadCTA";
 import { FeatureCard } from "@/components/FeatureCard";
 import { pageMeta } from "@/lib/meta";
@@ -8,9 +8,9 @@ import { FEATURES_KEYWORDS } from "@/lib/seo";
 
 export const metadata = pageMeta({
   slug: "features",
-  title: "Features — bookkeeping app for FMCG distributors",
+  title: "Salesman Collections, GST Billing & Van Stock",
   description:
-    "BolCash features: a ledger for each beat, beat collections matched to the bill, a reconciled daily close, item bills with schemes, stock and van stock, GST invoices with export for your CA and Tally, voice entry, WhatsApp statements, many Indian languages, offline use, and team roles.",
+    "Track salesman collections, reconcile cash and UPI payments, check van stock and create GST invoices with Tally export for your distribution business.",
   keywords: FEATURES_KEYWORDS,
 });
 
@@ -24,12 +24,20 @@ export default function Features() {
         ]}
       />
       <section className="mt-5 rounded-3xl bg-surface-2 p-6 sm:p-10">
-        <p className="eyebrow">Launching {LAUNCH}</p>
+        <p className="eyebrow">For FMCG distributors</p>
         <h1 className="section-title">BolCash features</h1>
         <p className="mt-4 max-w-2xl text-lg text-muted">
           Follow a retailer’s bill from the first sale to the evening cash count. Explore how
           Bolcash helps your team on the road and your accountant in the office.
         </p>
+        {PLAY_URL && (
+          <a
+            href="#download"
+            className="inline-flex min-h-11 items-center font-semibold text-primary underline"
+          >
+            Try Android open testing
+          </a>
+        )}
         <nav aria-label="Browse features" className="mt-5 flex flex-wrap gap-x-6">
           {[
             ["billing", "Bills and stock"],

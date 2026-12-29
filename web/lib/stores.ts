@@ -25,8 +25,9 @@ export function storeUrl(raw: string | undefined, store: "play" | "apple"): stri
   return ok ? u.toString() : undefined;
 }
 
-// Set at build time (environment variables). Not set = that store's button is not shown.
-export const PLAY_URL = storeUrl(process.env.PLAY_STORE_URL, "play");
+// Default to the Android open test. Set PLAY_STORE_URL to an empty string to hide it.
+const openTest = "https://play.google.com/store/apps/details?id=com.syntaro.aismartcashbook";
+export const PLAY_URL = storeUrl(process.env.PLAY_STORE_URL ?? openTest, "play");
 // Also needs flags.appStore, which stays false until the app is approved in the App Store.
 export const APP_STORE_URL = flags.appStore
   ? storeUrl(process.env.APP_STORE_URL, "apple")

@@ -4,10 +4,10 @@
   "name": "Wholesale",
   "plural": "wholesalers",
   "blurb": "Udhar, bills and stock for a wholesale business",
-  "intro": "A wholesaler gives a lot on credit to many buyers. BolCash helps you keep every buyer's dues, bills and payments in one place.",
+  "intro": "Create GST invoices, track outstanding payments from wholesale buyers and export records to Tally for your accountant.",
   "uses": [
     {
-      "title": "Buyer ledger",
+      "title": "Buyer balances",
       "body": "See what each buyer owes, and the age of the dues."
     },
     {
@@ -18,5 +18,6 @@
       "title": "Purchase GST check",
       "body": "Compare your purchase bills with the purchase GST file your CA gives you."
     }
-  ]
+  ],
+  "searchTitle": "Wholesale GST Billing & Udhar Khata App"
 }

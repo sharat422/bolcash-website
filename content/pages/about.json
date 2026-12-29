@@ -4,7 +4,7 @@
   "group": "trust",
   "title": "About BolCash",
   "description": "What BolCash is, who it is for, and how this website works.",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "reviewed": true,
   "draftNote": "TODO: verify the company details (name, address, team) after the company is created.",
   "sections": [
@@ -12,7 +12,7 @@
       "heading": "What BolCash is",
       "paragraphs": [
         "BolCash is an end-to-end cash management app for distributors, agencies and manufacturers. It helps you record credit and cash, follow up what customers owe, and close the day's cash, all on your phone.",
-        "The app is not launched yet."
+        "Bolcash is in open testing on Google Play for Android."
       ]
     },
     {

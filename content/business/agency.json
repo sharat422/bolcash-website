@@ -4,10 +4,10 @@
   "name": "Agency",
   "plural": "agencies",
   "blurb": "Records for an agency that sells for companies",
-  "intro": "An agency sells on behalf of companies and chases the money from many parties. BolCash helps you keep each party's account and see who is late.",
+  "intro": "Manage agency billing and track payments for each dealer. See overdue balances and share payment reminders in the dealer’s language.",
   "uses": [
     {
-      "title": "Party accounts",
+      "title": "Dealer accounts",
       "body": "Keep a separate account for each party, with every bill and every payment against it."
     },
     {
@@ -18,5 +18,6 @@
       "title": "Reports for your CA",
       "body": "Export your invoices and GST reports so your CA does not retype them."
     }
-  ]
+  ],
+  "searchTitle": "Agency Billing & Payment Tracking App"
 }

@@ -8,17 +8,17 @@ import { Icon } from "@/components/Icon";
 import { JsonLd } from "@/components/JsonLd";
 import { WaitlistForm } from "@/components/WaitlistForm";
 import { pageMeta } from "@/lib/meta";
-import { LAUNCH } from "@/lib/site";
+import { PLAY_URL } from "@/lib/stores";
 import { DEMO_TEXT } from "@/lib/waitlist";
 import { FAQ_ITEMS, HOME_KEYWORDS, organizationJsonLd, softwareApplicationJsonLd } from "@/lib/seo";
 
-const title = "Bolcash — cash management for FMCG distributors in India";
+const title = "Bolcash — FMCG Distributor App for Collections & Retailer Dues";
 export const metadata: Metadata = {
   ...pageMeta({
     slug: "",
     title,
     description:
-      "Track retailer bills, cash and UPI collections, payment promises and daily balances by beat with Bolcash, a khata app for FMCG distributors in India.",
+      "Track retailer bills, cash and UPI collections, outstanding dues and payment promises by beat. Bolcash is an Android khata app for FMCG distributors in India.",
     keywords: HOME_KEYWORDS,
   }),
   title: { absolute: title },
@@ -77,8 +77,8 @@ export default function Home() {
               </span>
             </h1>
             <p className="max-w-lg text-base text-muted sm:text-lg lg:text-xl">
-              Track bills, cash and UPI collections in a separate khata for each beat. See who still
-              owes you at the end of the day.
+              With Bolcash, track each salesman’s cash and UPI collections by beat. Match payments
+              to bills and see each retailer’s outstanding dues at day-end.
             </p>
             <div className="mt-7 flex flex-wrap items-center gap-2 sm:gap-4">
               <Button href="#waitlist" className="gap-2 py-3 max-sm:px-2.5 max-sm:text-sm">
@@ -97,10 +97,14 @@ export default function Home() {
                 </span>
               </a>
             </div>
-            <p className="mt-5 flex items-center gap-2 text-sm text-muted">
-              <Icon name="calendar" size={17} />
-              Launching {LAUNCH}
-            </p>
+            {PLAY_URL && (
+              <a
+                href={PLAY_URL}
+                className="mt-3 inline-flex min-h-11 items-center gap-2 font-semibold text-primary underline underline-offset-4"
+              >
+                Join open testing on Google Play <Icon name="arrow" size={17} />
+              </a>
+            )}
           </div>
           <CollectionPreview />
         </div>
