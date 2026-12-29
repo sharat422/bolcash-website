@@ -1,6 +1,6 @@
 # BolCash.com
 
-Marketing and help website for BolCash (app not launched yet). Rules and commands: see [CLAUDE.md](CLAUDE.md).
+Marketing and help website for BolCash (Android open testing). Rules and commands: see [CLAUDE.md](CLAUDE.md).
 
 - `web/`: Next.js static site (pnpm)
 - `api/`: FastAPI (uv)
@@ -32,12 +32,12 @@ See the rows: `sqlite3 api/waitlist.db "select * from waitlist_signup"`.
 
 ## Store links (download buttons)
 
-No download button is shown until a real store URL is set **when you build the website**.
+The Android open test defaults to [Bolcash on Google Play](https://play.google.com/store/apps/details?id=com.syntaro.aismartcashbook). The homepage links directly to Play. Content pages use the existing button, QR code and static redirect. Demo requests stay available.
 
 | Variable | What |
 | --- | --- |
-| `PLAY_STORE_URL` | `https://play.google.com/store/apps/details?id=<package>`. Turns on the Google Play button, the QR code and the `/go/play` redirect. |
+| `PLAY_STORE_URL` | Optional build-time override. Set to an empty string to hide the Google Play links and QR code. |
 | `APP_STORE_URL` | `https://apps.apple.com/<country>/app/<name>/id<digits>`. Also needs `appStore: true` in `web/lib/flags.ts`, which stays `false` until the app is approved in the App Store (not for TestFlight). |
 
 A placeholder, a search page, a TestFlight link or an `http://` link is ignored. Until then, content pages end with a "Request a demo" box, and `/go/play` and `/go/appstore` say the app is not there yet.
-Example: `PLAY_STORE_URL="https://play.google.com/store/apps/details?id=com.example.app" pnpm build`, then `pnpm check:links`.
+Run `pnpm build` and `pnpm check:links` to check the default configuration.

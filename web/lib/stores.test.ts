@@ -33,8 +33,10 @@ describe("storeUrl", () => {
     }
   });
 
-  it("nothing is configured by default, and the App Store stays off", () => {
-    expect(PLAY_URL).toBeUndefined();
+  it("uses the Android open test by default and keeps the App Store off", () => {
+    expect(PLAY_URL).toBe(
+      "https://play.google.com/store/apps/details?id=com.syntaro.aismartcashbook",
+    );
     expect(APP_STORE_URL).toBeUndefined();
   });
 });

@@ -4,10 +4,10 @@
   "name": "Distributor",
   "plural": "distributors",
   "blurb": "Beat ledgers, bills and a daily close for your distributorship",
-  "intro": "If you buy from companies and sell to retailers on fixed routes, you need to know who owes you and what is left in stock. BolCash keeps the ledger, the bills and the day's close on your phone.",
+  "intro": "Check outstanding retailer dues, match cash and UPI payments to bills and reconcile each salesman’s collections at the end of the day.",
   "uses": [
     {
-      "title": "Retailer ledger",
+      "title": "Retailer dues by bill",
       "body": "Every retailer has a ledger. Bills add to it and collections cut it, so you see what is due."
     },
     {
@@ -18,5 +18,6 @@
       "title": "Daily close",
       "body": "Match cash, UPI and credit at day-end, beat by beat, and send statements to retailers."
     }
-  ]
+  ],
+  "searchTitle": "Distributor Khata App for Retailer Dues & Collections"
 }

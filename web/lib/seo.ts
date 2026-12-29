@@ -1,4 +1,5 @@
 import { SITE_URL } from "./site";
+import { APP_STORE_URL, PLAY_URL } from "./stores";
 
 /**
  * Search keywords for Bolcash. Target: FMCG distributors and agencies
@@ -13,6 +14,9 @@ import { SITE_URL } from "./site";
  */
 export const HOME_KEYWORDS = [
   "khata app for FMCG distributors",
+  "salesman collection app",
+  "retailer outstanding dues tracker",
+  "cash and UPI reconciliation",
   "distributor khata app",
   "udhar khata app for distributors",
   "FMCG distributor billing software",
@@ -81,7 +85,7 @@ export const FAQ_ITEMS: { question: string; answer: string }[] = [
       "A beat is the fixed route a salesman covers, usually on the same day each week. A beat plan lists which retailers to visit, in which order, so no shop is missed and no day is wasted.",
   },
   {
-    question: "How do I track collections on a beat?",
+    question: "How do I track salesman collections and retailer dues by beat?",
     answer:
       "Record each collection against the retailer's bill, on the beat itself. Bolcash keeps one ledger per beat, so one salesman's collections never mix with another's, and you can see what is still due on each bill.",
   },
@@ -91,7 +95,7 @@ export const FAQ_ITEMS: { question: string; answer: string }[] = [
       "Match each UPI payment to the retailer's bill by hand, using the UPI reference. Bolcash records UPI payments against the bill and never holds or moves your money.",
   },
   {
-    question: "How do I do a daily close for a distributor?",
+    question: "How do I reconcile cash and UPI collections at day-end?",
     answer:
       "At the end of the day, match the cash collected to what was written down, for each beat. Bolcash reconciles cash, UPI, credit given and credit collected at the end of the day.",
   },
@@ -112,8 +116,9 @@ export const FAQ_ITEMS: { question: string; answer: string }[] = [
   },
   {
     question: "How do I start with Bolcash?",
-    answer:
-      "Request a founding distributor demo. We plan a 7-day parallel run on one beat — paper and Tally continue while you compare cash, dues and promises every evening.",
+    answer: PLAY_URL
+      ? "Join Android open testing on Google Play or request a demo. Try one beat alongside your existing records and compare collections and dues each evening."
+      : "Request a founding distributor demo. We plan a 7-day parallel run on one beat while you keep using paper and Tally.",
   },
   {
     question: "Which businesses is Bolcash for?",
@@ -129,7 +134,9 @@ export function softwareApplicationJsonLd() {
     "@type": "SoftwareApplication",
     name: "Bolcash",
     applicationCategory: "BusinessApplication",
-    operatingSystem: "Android, iOS",
+    operatingSystem: APP_STORE_URL ? "Android, iOS" : "Android",
+    url: SITE_URL + "/",
+    ...(PLAY_URL ? { downloadUrl: PLAY_URL } : {}),
     description:
       "Cash management for FMCG distributors in India: beat-wise ledger, credit billing, collections, promise-to-pay, voice entry, bill scan, GST invoices with Tally export, and daily cash close.",
     inLanguage: ["en", "hi", "te", "ta", "kn", "ml", "mr", "gu", "bn", "pa"],

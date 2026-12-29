@@ -4,6 +4,7 @@ import { Button } from "@/components/Button";
 import { FeatureCard } from "@/components/FeatureCard";
 import { WaitlistForm } from "@/components/WaitlistForm";
 import { pageMeta } from "@/lib/meta";
+import { PLAY_URL } from "@/lib/stores";
 import { LAUNCH } from "@/lib/site";
 import { WAITLIST_TEXT_KN } from "@/lib/waitlist";
 
@@ -65,7 +66,8 @@ export default function KannadaHome() {
           ಬೋಲ್‌ಕ್ಯಾಶ್ — ಭಾರತದ FMCG ವಿತರಕರಿಗಾಗಿ ಬುಕ್‌ಕೀಪಿಂಗ್ ಆ್ಯಪ್
         </h1>
         <p className="mt-3 text-lg text-muted">{tagline}</p>
-        <div className="mt-5">
+        <div className="mt-5 flex flex-wrap gap-3">
+          {PLAY_URL && <Button href={PLAY_URL}>Google Play ನಲ್ಲಿ ಓಪನ್ ಟೆಸ್ಟಿಂಗ್‌ಗೆ ಸೇರಿ</Button>}
           <Button href="#waitlist">ವೇಟ್‌ಲಿಸ್ಟ್‌ಗೆ ಸೇರಿ</Button>
         </div>
       </section>

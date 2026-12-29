@@ -35,8 +35,10 @@ describe("DownloadCTA with a Google Play URL configured", () => {
   });
 });
 
-describe("DownloadCTA with no store URL configured (the default)", () => {
-  const html = renderToStaticMarkup(<DownloadCTA slug="tools/emi" title="EMI calculator" />);
+describe("DownloadCTA with no store URL configured", () => {
+  const html = renderToStaticMarkup(
+    <DownloadCTA slug="tools/emi" title="EMI calculator" playStore={false} />,
+  );
 
   it("shows no store button, no QR code and no /go/ link", () => {
     expect(html).not.toContain("/go/");
@@ -54,7 +56,9 @@ describe("DownloadCTA with no store URL configured (the default)", () => {
   });
 
   it("an App Store URL alone shows only the App Store button", () => {
-    const only = renderToStaticMarkup(<DownloadCTA slug="x" title="X" appStore />);
+    const only = renderToStaticMarkup(
+      <DownloadCTA slug="x" title="X" playStore={false} appStore />,
+    );
     expect(only).toContain("/go/appstore?src=x");
     expect(only).not.toContain("/go/play");
     expect(only).not.toContain("<svg");

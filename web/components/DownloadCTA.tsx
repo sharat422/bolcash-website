@@ -35,16 +35,27 @@ export function DownloadCTA({
   return (
     <section id="download" className="mt-12 rounded-lg bg-surface-2 p-6">
       <h2 className="text-2xl font-bold">
-        {live ? "Download BolCash" : "Be a founding distributor"}
+        {playStore
+          ? "Try Bolcash on Android"
+          : live
+            ? "Download BolCash"
+            : "Be a founding distributor"}
       </h2>
       {!live && (
         <p className="mt-2 text-muted">
           Request a demo and start with a 7-day parallel run on one beat. Tally stays.
         </p>
       )}
-      <div className="mt-4 flex flex-col gap-6 sm:flex-row sm:items-center">
+      <div className="mt-4 flex flex-col gap-6 md:flex-row md:items-center">
         <div className="flex flex-col gap-3 sm:flex-1">
-          {playStore && <Button href={`/go/play?src=${src}`}>Get it on Google Play</Button>}
+          {playStore && (
+            <Button
+              href={`/go/play?src=${src}`}
+              className="py-2 text-center max-sm:px-2 max-sm:text-sm"
+            >
+              Join open testing on Google Play
+            </Button>
+          )}
           {appStore && <Button href={`/go/appstore?src=${src}`}>Download on the App Store</Button>}
           {!live && <Button href="/#waitlist">Request a demo</Button>}
           <Button href={share} variant="outline" external>
@@ -52,10 +63,10 @@ export function DownloadCTA({
           </Button>
         </div>
         {playStore && (
-          <div className="flex items-center gap-3 sm:flex-col sm:text-center">
+          <div className="flex flex-col items-center gap-3 text-center">
             <div
               role="img"
-              aria-label="QR code to download BolCash on Android"
+              aria-label="QR code for Bolcash open testing on Google Play"
               className="h-32 w-32 shrink-0 rounded-md bg-white [&>svg]:h-full [&>svg]:w-full"
               dangerouslySetInnerHTML={{ __html: qr }}
             />

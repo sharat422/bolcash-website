@@ -23,6 +23,9 @@ test("every URL in sitemap.xml is a real page, and noindex pages are left out", 
   for (const p of paths) {
     const page = await request.get(p);
     expect(page.status(), p).toBe(200);
+    const html = await page.text();
+    expect(html, p).toContain(`rel="canonical" href="https://www.bolcash.com${p}"`);
+    expect(html, p).not.toMatch(/<meta name="robots" content="[^"]*noindex/);
   }
 });
 
@@ -38,10 +41,10 @@ test("favicon is linked and served", async ({ page, request }) => {
 test("home page title, language and Open Graph match the hero", async ({ page }) => {
   await page.goto("/");
   await expect(page.locator("html")).toHaveAttribute("lang", "en-IN");
-  await expect(page).toHaveTitle("Bolcash — cash management for FMCG distributors in India");
+  await expect(page).toHaveTitle("Bolcash — FMCG Distributor App for Collections & Retailer Dues");
   await expect(page.locator('meta[property="og:title"]')).toHaveAttribute(
     "content",
-    "Bolcash — cash management for FMCG distributors in India",
+    "Bolcash — FMCG Distributor App for Collections & Retailer Dues",
   );
   const description = await page.locator('meta[name="description"]').getAttribute("content");
   expect(description).toMatch(/^Track retailer bills, cash and UPI collections/);

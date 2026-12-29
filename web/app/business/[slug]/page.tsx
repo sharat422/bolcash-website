@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: Props) {
   if (!b) notFound();
   return pageMeta({
     slug: `business/${slug}`,
-    title: `Udhar khata app for ${b.plural}`,
+    title: b.searchTitle ?? `Udhar khata app for ${b.plural}`,
     description: b.intro,
     keywords: [
       `udhar khata app for ${b.plural}`,

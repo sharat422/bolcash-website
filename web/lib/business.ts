@@ -7,6 +7,7 @@ export type Business = {
   plural: string;
   blurb: string;
   intro: string;
+  searchTitle?: string;
   uses: { title: string; body: string }[];
 };
 
