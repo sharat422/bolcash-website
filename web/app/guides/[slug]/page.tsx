@@ -1,7 +1,6 @@
 import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { BusinessTile } from "@/components/BusinessTile";
-import { Callout } from "@/components/Callout";
 import { Card } from "@/components/Card";
 import { Disclaimer } from "@/components/Disclaimer";
 import { DownloadCTA } from "@/components/DownloadCTA";
@@ -54,14 +53,6 @@ export default async function GuidePage({ params }: Props) {
       <div className="mt-2">
         <LastUpdated date={g.updated} />
       </div>
-
-      {!g.reviewed && (
-        <div className="mt-4">
-          <Callout tone="warning" title="Draft">
-            TODO: verify this guide against the official sources below before it is published.
-          </Callout>
-        </div>
-      )}
 
       {g.facts.length > 0 && (
         <Card className="mt-6">

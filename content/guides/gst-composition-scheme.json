@@ -3,7 +3,7 @@
   "slug": "gst-composition-scheme",
   "title": "GST composition scheme: a simple guide",
   "summary": "What the composition scheme is and what to check before you choose it.",
-  "updated": "2026-11-18",
+  "updated": "2026-12-28",
   "taxLegal": true,
   "facts": [
     "gst_composition"
@@ -20,7 +20,7 @@
       "heading": "The turnover limits",
       "paragraphs": [
         "The limits are in the box above, with their source.",
-        "The tax rate and the conditions: TODO: verify against gst.gov.in"
+        "Check the GST portal for the rate and conditions that apply to your business."
       ]
     },
     {

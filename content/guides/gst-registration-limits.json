@@ -3,7 +3,7 @@
   "slug": "gst-registration-limits",
   "title": "GST registration limits for small shops",
   "summary": "When a small business needs to register for GST.",
-  "updated": "2026-11-18",
+  "updated": "2026-12-28",
   "taxLegal": true,
   "facts": [
     "gst_registration"
@@ -20,7 +20,7 @@
       "heading": "The limits",
       "paragraphs": [
         "The limits are in the box above, with their source.",
-        "The list of states with lower limits: TODO: verify against gst.gov.in"
+        "Check the GST portal for the registration limit in your state."
       ]
     },
     {

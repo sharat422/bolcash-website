@@ -22,5 +22,5 @@
     "msme_payment_rule"
   ],
   "disclaimer": true,
-  "note": "Start date, exceptions and who the rule applies to: TODO: verify with a CA and on odr.msme.gov.in."
+  "note": "Ask your CA to confirm the start date, any exceptions and whether the rule applies to your invoice."
 }

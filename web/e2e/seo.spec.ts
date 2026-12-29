@@ -25,6 +25,7 @@ test("every URL in sitemap.xml is a real page, and noindex pages are left out", 
     expect(page.status(), p).toBe(200);
     const html = await page.text();
     expect(html, p).toContain(`rel="canonical" href="https://www.bolcash.com${p}"`);
+    expect(html, p).not.toMatch(/TODO:\s*verify/i);
     expect(html, p).not.toMatch(/<meta name="robots" content="[^"]*noindex/);
   }
 });

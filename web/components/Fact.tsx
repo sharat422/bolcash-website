@@ -16,7 +16,7 @@ export function Fact({ id }: { id: FactId }) {
             Source: {sourceName}
           </a>
         ) : (
-          <>TODO: verify</>
+          <>Source unconfirmed. Check before relying on this figure.</>
         )}
         {asOf ? ` (as of ${formatDate(asOf)})` : ""}
       </small>
