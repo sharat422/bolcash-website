@@ -49,7 +49,12 @@ export function DownloadCTA({
       <div className="mt-4 flex flex-col gap-6 md:flex-row md:items-center">
         <div className="flex flex-col gap-3 sm:flex-1">
           {playStore && (
-            <Button href={`/go/play?src=${src}`}>Join open testing on Google Play</Button>
+            <Button
+              href={`/go/play?src=${src}`}
+              className="py-2 text-center max-sm:px-2 max-sm:text-sm"
+            >
+              Join open testing on Google Play
+            </Button>
           )}
           {appStore && <Button href={`/go/appstore?src=${src}`}>Download on the App Store</Button>}
           {!live && <Button href="/#waitlist">Request a demo</Button>}

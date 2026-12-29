@@ -29,6 +29,7 @@ for (const path of [...content, "/guides/recording-partial-payments/"]) {
 }
 
 test("all homepage languages link to the same Play listing and each other", async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 800 });
   const paths = ["/", "/hi/", "/te/", "/kn/", "/ta/"];
   for (const path of paths) {
     await page.goto(path);
@@ -36,6 +37,11 @@ test("all homepage languages link to the same Play listing and each other", asyn
       "href",
       play,
     );
+    await page.evaluate(() => document.fonts.ready.then(() => undefined));
+    expect(
+      await page.evaluate(() => document.documentElement.scrollWidth),
+      path,
+    ).toBeLessThanOrEqual(360);
     for (const alt of paths) {
       const lang = alt === "/" ? "en" : alt.slice(1, 3);
       await expect(page.locator(`head link[hreflang="${lang}-IN"]`)).toHaveAttribute(

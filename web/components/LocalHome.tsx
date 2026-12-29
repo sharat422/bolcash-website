@@ -38,7 +38,7 @@ export function LocalHome({
   form: WaitlistText;
 }) {
   return (
-    <div lang={lang}>
+    <div lang={lang} className="[overflow-wrap:anywhere]">
       <section>
         <Badge tone="accent">{t.badge}</Badge>
         <h1 className="mt-3 text-3xl font-bold md:text-4xl">{t.h1}</h1>
